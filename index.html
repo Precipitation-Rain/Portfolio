@@ -9,7 +9,8 @@
   <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <script>(function(){var t='dark';try{t=localStorage.getItem('theme')||t}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
   
   <!-- FontAwesome for Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -25,7 +26,7 @@
       --bg-card-hover: #1d2538;
       --bg-glass: rgba(22, 28, 43, 0.75);
       
-      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-subtle: rgba(var(--ink), 0.08);
       --border-accent: rgba(56, 189, 248, 0.25);
       --border-glow: rgba(56, 189, 248, 0.5);
       
@@ -35,8 +36,8 @@
       
       --accent-teal: #3fb8ab;
       --accent-teal-glow: rgba(63, 184, 171, 0.15);
-      --accent-cyan: #4db8d4;
-      --accent-blue: #6396e8;
+      --accent-cyan: var(--brand-a);
+      --accent-blue: var(--brand-b);
       --accent-purple: #a07de8;
       --accent-amber: #e8b44a;
       --accent-emerald: #45c49e;
@@ -122,18 +123,18 @@
       font-family: var(--font-mono);
     }
 
-    .badge-teal { background: rgba(20, 184, 166, 0.12); color: #2dd4bf; border: 1px solid rgba(20, 184, 166, 0.3); }
-    .badge-blue { background: rgba(59, 130, 246, 0.12); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
-    .badge-purple { background: rgba(139, 92, 246, 0.12); color: #c084fc; border: 1px solid rgba(139, 92, 246, 0.3); }
-    .badge-amber { background: rgba(245, 158, 11, 0.12); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
-    .badge-emerald { background: rgba(16, 185, 129, 0.12); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
-    .badge-rose { background: rgba(244, 63, 94, 0.12); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.3); }
+    .badge-teal { background: rgba(20, 184, 166, 0.12); color: var(--c-teal); border: 1px solid rgba(20, 184, 166, 0.3); }
+    .badge-blue { background: rgba(59, 130, 246, 0.12); color: var(--c-blue); border: 1px solid rgba(59, 130, 246, 0.3); }
+    .badge-purple { background: rgba(139, 92, 246, 0.12); color: var(--c-purple); border: 1px solid rgba(139, 92, 246, 0.3); }
+    .badge-amber { background: rgba(245, 158, 11, 0.12); color: var(--c-amber); border: 1px solid rgba(245, 158, 11, 0.3); }
+    .badge-emerald { background: rgba(16, 185, 129, 0.12); color: var(--c-emerald); border: 1px solid rgba(16, 185, 129, 0.3); }
+    .badge-rose { background: rgba(244, 63, 94, 0.12); color: var(--c-rose); border: 1px solid rgba(244, 63, 94, 0.3); }
 
     .tag {
       font-family: var(--font-mono);
       font-size: 0.72rem;
       padding: 0.2rem 0.5rem;
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(var(--ink), 0.04);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-sm);
       color: var(--text-muted);
@@ -157,34 +158,34 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #4db8d4 0%, #6396e8 100%);
+      background: linear-gradient(135deg, var(--brand-a) 0%, var(--brand-b) 100%);
       color: #ffffff;
       box-shadow: 0 4px 14px rgba(77, 184, 212, 0.22);
     }
     .btn-primary:hover {
-      transform: translateY(-2px);
+     
       box-shadow: 0 6px 20px rgba(77, 184, 212, 0.35);
     }
 
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(var(--ink), 0.05);
       color: var(--text-main);
       border: 1px solid var(--border-subtle);
     }
     .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.1);
-      border-color: rgba(255, 255, 255, 0.2);
-      transform: translateY(-2px);
+      background: rgba(var(--ink), 0.1);
+      border-color: rgba(var(--ink), 0.2);
+     
     }
 
     .btn-outline {
       background: transparent;
-      color: #38bdf8;
+      color: var(--c-cyan);
       border: 1px solid rgba(56, 189, 248, 0.3);
     }
     .btn-outline:hover {
       background: rgba(56, 189, 248, 0.1);
-      border-color: #38bdf8;
+      border-color: var(--c-cyan);
     }
 
     .btn-sm {
@@ -199,7 +200,7 @@
 
     .section-subtitle {
       font-family: var(--font-mono);
-      color: #6db8d8;
+      color: var(--c-sky);
       font-size: 0.82rem;
       text-transform: uppercase;
       letter-spacing: 0.1em;
@@ -213,7 +214,7 @@
       display: inline-block;
       width: 12px;
       height: 2px;
-      background: #6db8d8;
+      background: var(--c-sky);
     }
 
     .section-title {
@@ -239,7 +240,7 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background: rgba(10, 13, 20, 0.85);
+      background: rgba(var(--well), 0.85);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-subtle);
       padding: 0.9rem 0;
@@ -264,7 +265,7 @@
       width: 38px;
       height: 38px;
       border-radius: 10px;
-      background: linear-gradient(135deg, #4db8d4, #6396e8);
+      background: linear-gradient(135deg, var(--brand-a), var(--brand-b));
       display: flex;
       align-items: center;
       justify-content: center;
@@ -319,7 +320,7 @@
       left: 0;
       right: 0;
       height: 2px;
-      background: #6db8d8;
+      background: var(--c-sky);
       border-radius: 2px;
     }
 
@@ -333,7 +334,7 @@
       width: 36px;
       height: 36px;
       border-radius: var(--radius-sm);
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(var(--ink), 0.04);
       border: 1px solid var(--border-subtle);
       color: var(--text-muted);
       display: flex;
@@ -343,9 +344,9 @@
       transition: var(--transition-fast);
     }
     .social-btn:hover {
-      background: rgba(255, 255, 255, 0.08);
+      background: rgba(var(--ink), 0.08);
       color: var(--text-main);
-      border-color: rgba(255, 255, 255, 0.2);
+      border-color: rgba(var(--ink), 0.2);
     }
 
     /* ==========================================================================
@@ -373,7 +374,7 @@
       border-radius: 30px;
       font-size: 0.8rem;
       font-family: var(--font-mono);
-      color: #34d399;
+      color: var(--c-emerald);
       margin-bottom: 1.5rem;
     }
 
@@ -402,7 +403,7 @@
     }
 
     .hero-title .gradient-text {
-      background: linear-gradient(135deg, #e2e8f0 0%, #6db8d8 50%, #65c4b0 100%);
+      background: linear-gradient(135deg, var(--text-main) 0%, var(--c-sky) 50%, #65c4b0 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -446,7 +447,7 @@
       line-height: 1.2;
     }
     .stat-num span {
-      color: #6db8d8;
+      color: var(--c-sky);
     }
 
     .stat-label {
@@ -506,7 +507,7 @@
     }
 
     .pipeline-node {
-      background: rgba(255, 255, 255, 0.03);
+      background: rgba(var(--ink), 0.03);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
       padding: 0.75rem 1rem;
@@ -516,7 +517,7 @@
       transition: var(--transition-fast);
     }
     .pipeline-node:hover {
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(var(--ink), 0.06);
       border-color: var(--border-accent);
     }
 
@@ -550,7 +551,7 @@
       font-family: var(--font-mono);
       font-size: 0.8rem;
       font-weight: 600;
-      color: #38bdf8;
+      color: var(--c-cyan);
     }
 
     /* ==========================================================================
@@ -595,7 +596,7 @@
 
     .search-input {
       width: 100%;
-      background: rgba(10, 13, 20, 0.6);
+      background: rgba(var(--well), 0.6);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
       padding: 0.65rem 1rem 0.65rem 2.5rem;
@@ -606,7 +607,7 @@
       transition: var(--transition-fast);
     }
     .search-input:focus {
-      border-color: #6db8d8;
+      border-color: var(--c-sky);
       box-shadow: 0 0 10px rgba(109, 184, 216, 0.15);
     }
 
@@ -618,7 +619,7 @@
     }
 
     .filter-pill {
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(var(--ink), 0.04);
       border: 1px solid var(--border-subtle);
       color: var(--text-muted);
       padding: 0.35rem 0.85rem;
@@ -629,13 +630,13 @@
       transition: var(--transition-fast);
     }
     .filter-pill:hover {
-      background: rgba(255, 255, 255, 0.08);
+      background: rgba(var(--ink), 0.08);
       color: var(--text-main);
     }
     .filter-pill.active {
-      background: #4db8d4;
+      background: var(--brand-a);
       color: #ffffff;
-      border-color: #4db8d4;
+      border-color: var(--brand-a);
       font-weight: 600;
       box-shadow: 0 2px 8px rgba(77, 184, 212, 0.2);
     }
@@ -662,7 +663,7 @@
       position: relative;
     }
     .project-card:hover {
-      transform: translateY(-4px);
+     
       border-color: var(--border-accent);
       box-shadow: var(--shadow-lg);
     }
@@ -689,7 +690,7 @@
 
     .project-subtitle {
       font-size: 0.88rem;
-      color: #38bdf8;
+      color: var(--c-cyan);
       font-family: var(--font-mono);
       margin-bottom: 0.85rem;
     }
@@ -706,7 +707,7 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 0.6rem;
-      background: rgba(10, 13, 20, 0.6);
+      background: rgba(var(--well), 0.6);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-md);
       padding: 0.75rem;
@@ -751,7 +752,7 @@
        ========================================================================== */
     .lab-section {
       padding: 4rem 0;
-      background: rgba(17, 22, 34, 0.6);
+      background: rgba(var(--well), 0.6);
       border-top: 1px solid var(--border-subtle);
       border-bottom: 1px solid var(--border-subtle);
       margin: 4rem 0;
@@ -790,12 +791,12 @@
     }
     .lab-tab:hover {
       color: var(--text-main);
-      background: rgba(255, 255, 255, 0.02);
+      background: rgba(var(--ink), 0.02);
     }
     .lab-tab.active {
-      color: #6db8d8;
+      color: var(--c-sky);
       background: var(--bg-card);
-      border-bottom: 2px solid #6db8d8;
+      border-bottom: 2px solid var(--c-sky);
     }
 
     .lab-content {
@@ -832,7 +833,7 @@
     }
 
     .input-group label span {
-      color: #38bdf8;
+      color: var(--c-cyan);
       font-family: var(--font-mono);
     }
 
@@ -855,7 +856,7 @@
 
     /* Calculator Result Display Box */
     .calc-result-box {
-      background: rgba(10, 13, 20, 0.8);
+      background: rgba(var(--well), 0.8);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
       padding: 1.5rem;
@@ -877,7 +878,7 @@
       font-family: var(--font-heading);
       font-size: 2.8rem;
       font-weight: 700;
-      color: #38bdf8;
+      color: var(--c-cyan);
       line-height: 1;
     }
 
@@ -928,9 +929,9 @@
       display: flex;
       gap: 0.6rem;
     }
-    .term-prefix { color: #38bdf8; }
-    .term-success { color: #34d399; }
-    .term-warn { color: #fbbf24; }
+    .term-prefix { color: var(--c-cyan); }
+    .term-success { color: var(--c-emerald); }
+    .term-warn { color: var(--c-amber); }
 
     /* ==========================================================================
        TECHNICAL SKILLS ARCHITECTURE MATRIX
@@ -960,7 +961,7 @@
     }
     .skill-icon-header i {
       font-size: 1.4rem;
-      color: #38bdf8;
+      color: var(--c-cyan);
     }
     .skill-cat-title {
       font-family: var(--font-heading);
@@ -1013,20 +1014,20 @@
       transition: var(--transition-fast);
     }
     .contact-item:hover {
-      color: #38bdf8;
+      color: var(--c-cyan);
     }
 
     .contact-item i {
       width: 40px;
       height: 40px;
       border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(var(--ink), 0.04);
       border: 1px solid var(--border-subtle);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 1rem;
-      color: #38bdf8;
+      color: var(--c-cyan);
     }
 
     .form-group {
@@ -1047,7 +1048,7 @@
       outline: none;
     }
     .form-input:focus {
-      border-color: #6db8d8;
+      border-color: var(--c-sky);
     }
 
     textarea.form-input {
@@ -1154,6 +1155,150 @@
       .skills-grid { grid-template-columns: 1fr; }
       .input-grid { grid-template-columns: 1fr; }
     }
+
+    /* ==========================================================================
+       V2: THEMES, TYPE, MOTION AND NEW SECTIONS
+       ========================================================================== */
+    :root {
+      --font-heading: "Bricolage Grotesque", "Segoe UI", sans-serif;
+      --font-body: "Figtree", "Segoe UI", sans-serif;
+      --brand-a: #0d789e; --brand-b: #4a66d4;
+      color-scheme: dark;
+    }
+    :root, .code-block, .terminal-box, .code-window {
+      --ink: 255, 255, 255; --well: 10, 13, 20;
+      --c-sky: #6db8d8; --c-cyan: #38bdf8; --c-teal: #2dd4bf; --c-blue: #60a5fa;
+      --c-purple: #c084fc; --c-amber: #fbbf24; --c-emerald: #34d399; --c-rose: #fb7185;
+      --text-main: #f1f5f9; --text-muted: #a3b1c6; --text-dim: #8b99ae;
+      --border-subtle: rgba(255, 255, 255, 0.1);
+    }
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --ink: 15, 23, 42; --well: 235, 242, 248;
+      --bg-main: #f4f8fb; --bg-surface: #ffffff; --bg-card: #ffffff; --bg-card-hover: #f0f6fa;
+      --text-main: #0f1c2e; --text-muted: #46566c; --text-dim: #5a697f;
+      --border-subtle: rgba(15, 28, 46, 0.13); --border-accent: rgba(13, 120, 158, 0.45);
+      --c-sky: #0d6f93; --c-cyan: #0369a1; --c-teal: #0f766e; --c-blue: #1d4ed8;
+      --c-purple: #7e22ce; --c-amber: #92500a; --c-emerald: #047857; --c-rose: #be123c;
+      --shadow-sm: 0 2px 8px rgba(15, 28, 46, 0.06); --shadow-md: 0 8px 24px rgba(15, 28, 46, 0.08); --shadow-lg: 0 16px 40px rgba(15, 28, 46, 0.1);
+    }
+    ::-webkit-scrollbar-thumb { background: var(--text-dim); }
+    :focus-visible { outline: 2px solid var(--c-cyan); outline-offset: 3px; }
+
+    /* Type: Bricolage for headings, Figtree for reading, JetBrains Mono for code only */
+    .brand-title, .hero-status, .stat-label, .node-desc, .project-subtitle, .metric-lbl, .section-subtitle, .score-status, .badge { font-family: var(--font-body); }
+    .badge, .metric-lbl, .section-subtitle { text-transform: none; letter-spacing: 0; }
+    .section-subtitle { font-size: 0.95rem; font-weight: 600; }
+    .section-title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 750; letter-spacing: -0.03em; line-height: 1.1; text-wrap: balance; }
+    .section-desc { font-size: 1.08rem; }
+    .project-title { font-size: 1.6rem; letter-spacing: -0.02em; line-height: 1.2; }
+    .project-subtitle { font-size: 0.98rem; font-weight: 500; }
+    .project-summary { font-size: 0.98rem; }
+    .metric-val { font-size: 1.25rem; }
+    .metric-lbl, .stat-label, .node-desc { font-size: 0.8rem; }
+    .brand-title { font-size: 0.8rem; }
+    .brand-name { white-space: nowrap; }
+    .hero-title { font-size: clamp(2.1rem, 5.4vw, 4.2rem); font-weight: 800; line-height: 1.06; letter-spacing: -0.04em; }
+    .skills-section.container, .contact-section.container { padding-left: 1.5rem; padding-right: 1.5rem; }
+
+    /* Navigation */
+    .nav-links { gap: 1.4rem; }
+    button.social-btn { cursor: pointer; font-size: 1rem; }
+    .menu-btn { display: none; }
+    #themeToggle i { transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+    #themeToggle:hover i { transform: rotate(40deg); }
+    ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+    /* Hero: the headline is the control */
+    .roles { display: flex; flex-direction: column; align-items: flex-start; }
+    .role-word { font: inherit; letter-spacing: inherit; line-height: 1.12; padding: 0; border: 0; background: none; color: var(--text-dim); opacity: 0.6; cursor: pointer; text-align: left; }
+    .role-word:hover { opacity: 1; color: var(--text-main); }
+    .role-word[aria-pressed="true"] { opacity: 1; color: var(--c-sky); }
+    .viz-title { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; }
+    .viz-sub { color: var(--text-muted); font-size: 0.93rem; margin-top: 0.25rem; }
+    .viz { display: block; width: 100%; height: 320px; margin: 0.75rem 0; cursor: pointer; touch-action: pan-y; }
+    .viz-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .viz-chip { font-family: var(--font-body); font-size: 0.88rem; font-weight: 600; padding: 0.35rem 0.8rem; border-radius: 20px; border: 1px solid var(--border-subtle); background: rgba(var(--ink), 0.04); color: var(--text-muted); cursor: pointer; }
+    .viz-chip:hover { color: var(--text-main); border-color: var(--border-accent); }
+    .viz-chip[aria-pressed="true"] { background: var(--brand-a); border-color: var(--brand-a); color: #ffffff; }
+    .viz-read { margin-top: 0.85rem; min-height: 4.6em; font-size: 0.97rem; line-height: 1.55; color: var(--text-main); }
+    .status-dot { animation: none; }
+    .btn:hover, .project-card:hover, .win-card:hover { transform: none; }
+
+    /* Cards */
+    .card-actions { flex-wrap: wrap; }
+    .card-meta { gap: 0.5rem; flex-wrap: wrap; }
+    .btn-live { background: rgba(16, 185, 129, 0.14); color: var(--c-emerald); border-color: rgba(16, 185, 129, 0.45); }
+    .btn-live:hover { background: rgba(16, 185, 129, 0.24); }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #10b981; }
+    .more-row { display: flex; justify-content: center; margin-top: 2rem; }
+    .modal-shot { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border-subtle); margin-bottom: 1.5rem; }
+
+    /* Live link under a project */
+    .card-top { flex: 1; }
+    .live-link { display: flex; align-items: center; gap: 0.85rem; margin-top: 1rem; padding: 0.75rem 1rem; border-radius: var(--radius-md); border: 1px solid rgba(16, 185, 129, 0.45); background: rgba(16, 185, 129, 0.1); color: var(--c-emerald); text-decoration: none; font-size: 0.95rem; line-height: 1.4; transition: var(--transition-normal); }
+    .live-link:hover { background: rgba(16, 185, 129, 0.2); }
+    .live-link > span:nth-child(2) { flex: 1; min-width: 0; }
+    .live-link .live-dot { flex: none; }
+    .live-url { overflow-wrap: anywhere; margin-left: 0.35rem; }
+    .live-link small { display: block; color: var(--text-muted); font-size: 0.83rem; }
+    .win-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+    .win-text a { color: var(--c-cyan); }
+
+    /* Languages */
+    .lang-section { padding: 1rem 0 2rem; }
+    .lang-wrap { display: grid; grid-template-columns: 1fr 1.35fr; gap: 1.5rem; align-items: stretch; }
+    .lang-list { display: flex; flex-direction: column; gap: 0.75rem; }
+    .lang-btn { flex: 1; text-align: left; padding: 1.1rem 1.25rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle); background: var(--bg-card); color: var(--text-main); font-family: var(--font-body); cursor: pointer; transition: var(--transition-normal); }
+    .lang-btn:hover { border-color: var(--border-accent); }
+    .lang-btn[aria-pressed="true"] { border-color: var(--c-sky); box-shadow: inset 4px 0 0 var(--c-sky); }
+    .lang-name { display: block; font-family: var(--font-heading); font-size: 1.6rem; font-weight: 750; letter-spacing: -0.02em; line-height: 1.2; }
+    .lang-use { display: block; color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; margin-top: 0.2rem; }
+    .code-window { background: #0b1018; color: #e2e8f0; border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; min-width: 0; min-height: 430px; box-shadow: var(--shadow-lg); }
+    .code-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.8rem 1.1rem; border-bottom: 1px solid var(--border-subtle); font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted); }
+    .code-head a { color: var(--c-sky); text-decoration: none; font-family: var(--font-body); font-size: 0.88rem; font-weight: 600; white-space: nowrap; }
+    .code-head a:hover { text-decoration: underline; }
+    .code-window pre { margin: 0; padding: 1.2rem; overflow: auto; font-family: var(--font-mono); font-size: 0.83rem; line-height: 1.75; }
+    .ln { display: block; width: max-content; min-width: 1ch; }
+    .k { color: #c084fc; } .t { color: #86efac; } .n { color: #fbbf24; } .c { color: #8b99ae; font-style: italic; }
+
+    /* Achievements */
+    .win-section { padding: 3rem 0; }
+    .win-card { padding: 1.6rem; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); display: flex; flex-direction: column; transition: var(--transition-normal); }
+    .win-card:hover { border-color: var(--border-accent); }
+    .win-big { font-family: var(--font-heading); font-size: 2.5rem; font-weight: 800; letter-spacing: -0.04em; line-height: 1.1; color: var(--c-sky); }
+    .win-title { font-family: var(--font-heading); font-size: 1.2rem; font-weight: 700; margin: 0.6rem 0 0.35rem; line-height: 1.3; }
+    .win-text { color: var(--text-muted); font-size: 0.97rem; }
+    .win-link { margin-top: auto; padding-top: 1rem; color: var(--c-cyan); font-weight: 600; font-size: 0.93rem; text-decoration: none; }
+    .win-link:hover { text-decoration: underline; }
+
+    @media (max-width: 1260px) {
+      .menu-btn { display: flex; }
+      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; padding: 0.5rem 1.5rem 1rem; background: var(--bg-surface); border-bottom: 1px solid var(--border-subtle); box-shadow: var(--shadow-md); }
+      .nav-links.open { display: flex; }
+      .nav-links li { width: 100%; }
+      .nav-link { display: block; padding: 0.8rem 0; font-size: 1.05rem; }
+      .nav-link.active::after { display: none; }
+      .nav-link.active { color: var(--c-sky); }
+    }
+    @media (max-width: 992px) {
+      .win-grid { grid-template-columns: repeat(2, 1fr); }
+      .lang-wrap { grid-template-columns: 1fr; }
+      .code-window { min-height: 0; }
+    }
+    @media (max-width: 640px) {
+      .win-grid { grid-template-columns: 1fr; }
+      .navbar .nav-actions a { display: none; }
+      .navbar-inner { gap: 0.75rem; }
+      .project-card, .lab-content, .contact-box { padding: 1.25rem; }
+      .detail-row { align-items: flex-start; gap: 1rem; }
+      .detail-row .val { text-align: right; }
+      .hero { padding-top: 2.5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+    }
   </style>
 </head>
 <body>
@@ -1171,14 +1316,17 @@
         </div>
       </a>
 
-      <ul class="nav-links">
+      <ul class="nav-links" id="navLinks">
         <li><a href="#projects" class="nav-link active">Projects</a></li>
-        <li><a href="#lab" class="nav-link">Interactive Lab</a></li>
-        <li><a href="#skills" class="nav-link">Technical Stack</a></li>
+        <li><a href="#lab" class="nav-link">AI Lab</a></li>
+        <li><a href="#languages" class="nav-link">Languages & Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
+        <button type="button" class="social-btn" id="themeToggle" aria-label="Switch to light theme" title="Switch theme"><i class="fas fa-sun"></i></button>
+        <button type="button" class="social-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
         <a href="https://github.com/Precipitation-Rain" target="_blank" class="social-btn" title="GitHub Profile">
           <i class="fab fa-github"></i>
         </a>
@@ -1206,36 +1354,32 @@
           <span>Open to Data Scientist, AI Engineer & Data Analyst Roles</span>
         </div>
 
-        <h1 class="hero-title">
-          I build <span class="gradient-text">AI agents</span>, train ML models, and find answers in millions of rows of data.
+        <h1 class="hero-title roles" id="roles">
+          <button type="button" class="role-word" data-role="ds" aria-pressed="true">Data Scientist</button>
+          <button type="button" class="role-word" data-role="ai" aria-pressed="false">AI Engineer</button>
+          <button type="button" class="role-word" data-role="da" aria-pressed="false">Data Analyst</button>
         </h1>
 
-        <p class="hero-bio">
-          Final-year CSE (AI & ML) student at Rajarambapu Institute of Technology. I build multi-agent systems and RAG assistants with LangChain and LangGraph, train deep learning and machine learning models and serve them through APIs, and back it all with solid data analysis in Python and SQL.
-        </p>
+        <p class="hero-bio" id="roleText">I train models, test them on data they have never seen, and report where they fail.</p>
 
         <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fas fa-layer-group"></i> Explore 14 Projects
-          </a>
-          <a href="#lab" class="btn btn-secondary">
-            <i class="fas fa-flask"></i> Try the Interactive Lab
-          </a>
+          <a href="#projects" class="btn btn-primary" id="roleCta">See my Data Scientist projects</a>
+          <a href="#projects" class="btn btn-secondary" onclick="document.querySelector('[data-filter=live]').click()"><span class="live-dot"></span> See Live Projects</a>
         </div>
 
         <!-- Key Metrics Bar -->
         <div class="hero-stats">
           <div class="stat-item">
             <div class="stat-num">21.7<span>M</span></div>
-            <div class="stat-label">Rows in Largest Dataset</div>
+            <div class="stat-label">Rows in largest dataset</div>
           </div>
           <div class="stat-item">
             <div class="stat-num">86.5<span>%</span></div>
-            <div class="stat-label">Accuracy on 9,498 Unseen Photos</div>
+            <div class="stat-label">Accuracy on 9,498 unseen photos</div>
           </div>
           <div class="stat-item">
-            <div class="stat-num">388<span>K</span></div>
-            <div class="stat-label">Drug-Reaction Pairs Scored</div>
+            <div class="stat-num">9<span></span></div>
+            <div class="stat-label">Apps deployed online</div>
           </div>
           <div class="stat-item">
             <div class="stat-num">9.20<span></span></div>
@@ -1244,60 +1388,14 @@
         </div>
       </div>
 
-      <!-- Hero Visual Pipeline Mock -->
+      <!-- Hero Visual: one set of dots, rearranged for each role -->
       <div class="hero-visual">
         <div class="hero-card-stack">
-          <div class="hero-card-header">
-            <div class="mac-dots">
-              <span class="mac-dot red"></span>
-              <span class="mac-dot yellow"></span>
-              <span class="mac-dot green"></span>
-            </div>
-            <span class="card-title-mini">project_overview.summary</span>
-          </div>
-
-          <div class="architecture-preview">
-            <div class="pipeline-node">
-              <div class="node-info">
-                <div class="node-icon" style="background: rgba(139, 92, 246, 0.15); color: #c084fc;"><i class="fas fa-robot"></i></div>
-                <div>
-                  <div class="node-title">AI Research Team</div>
-                  <div class="node-desc">Agents that search, read, write and review</div>
-                </div>
-              </div>
-              <div class="node-val">4 Steps</div>
-            </div>
-            <div class="pipeline-node">
-              <div class="node-info">
-                <div class="node-icon" style="background: rgba(244, 63, 94, 0.15); color: #fb7185;"><i class="fas fa-image"></i></div>
-                <div>
-                  <div class="node-title">Fake Food Photo Detector</div>
-                  <div class="node-desc">Catches edited photos in refund claims</div>
-                </div>
-              </div>
-              <div class="node-val">0.937 AUC</div>
-            </div>
-            <div class="pipeline-node">
-              <div class="node-info">
-                <div class="node-icon" style="background: rgba(59, 130, 246, 0.15); color: #60a5fa;"><i class="fas fa-file-pdf"></i></div>
-                <div>
-                  <div class="node-title">PDF RAG Assistant</div>
-                  <div class="node-desc">Answers with page-level sources</div>
-                </div>
-              </div>
-              <div class="node-val">RAG</div>
-            </div>
-            <div class="pipeline-node">
-              <div class="node-info">
-                <div class="node-icon" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24;"><i class="fas fa-city"></i></div>
-                <div>
-                  <div class="node-title">NYC 311 Data Cleaning</div>
-                  <div class="node-desc">41 messy columns, cleaned with DuckDB</div>
-                </div>
-              </div>
-              <div class="node-val">21.7M Rows</div>
-            </div>
-          </div>
+          <h2 class="viz-title" id="vizTitle"></h2>
+          <p class="viz-sub" id="vizSub"></p>
+          <canvas id="viz" class="viz" aria-hidden="true"></canvas>
+          <div class="viz-chips" id="vizChips"></div>
+          <p class="viz-read" id="vizRead" aria-live="polite"></p>
         </div>
       </div>
     </div>
@@ -1311,7 +1409,7 @@
       <div class="section-subtitle">Projects</div>
       <h2 class="section-title">What I've Built</h2>
       <p class="section-desc">
-        Fourteen projects across AI agents, RAG, deep learning, machine learning and large-scale data analysis. Every number comes from my own code and data.
+        Sixteen projects, strongest first. Filter by the role you are hiring for.
       </p>
     </div>
 
@@ -1323,33 +1421,75 @@
           <input type="text" id="projectSearch" class="search-input" placeholder="Search projects (e.g. LangGraph, RAG, PyTorch, FastAPI, Power BI)...">
         </div>
         <div style="display: flex; gap: 0.5rem; align-items: center; color: var(--text-dim); font-size: 0.8rem; font-family: var(--font-mono);">
-          <span>Showing <strong id="visibleCount" style="color:#6db8d8;">14</strong> of 14 projects</span>
+          <span>Showing <strong id="visibleCount" style="color:var(--c-sky);">14</strong> of 16 projects</span>
         </div>
       </div>
 
       <div class="pills-group" id="domainFilters">
         <button class="filter-pill active" data-filter="all">All</button>
-        <button class="filter-pill" data-filter="ai">AI Agents & RAG</button>
-        <button class="filter-pill" data-filter="ml">Machine & Deep Learning</button>
-        <button class="filter-pill" data-filter="healthcare">Healthcare</button>
-        <button class="filter-pill" data-filter="bigdata">Data Analysis</button>
-        <button class="filter-pill" data-filter="bi">BI Dashboards</button>
+        <button class="filter-pill" data-filter="ds">Data Scientist</button>
+        <button class="filter-pill" data-filter="ai">AI Engineer</button>
+        <button class="filter-pill" data-filter="da">Data Analyst</button>
+        <button class="filter-pill" data-filter="live">Live & Demo</button>
       </div>
     </div>
 
     <!-- Project Cards Grid -->
     <div class="projects-grid" id="projectsGrid">
 
-      <!-- Research Desk: Multi-Agent Assistant -->
-      <article class="project-card" data-domain="ai" data-search="research desk: multi-agent assistant multi-agent ai langchain agents langchain groq tavily beautifulsoup streamlit">
+      <!-- AI-Based Food Image Verification for Online Delivery Complaint Analysis -->
+      <article class="project-card" data-domain="ds ai" data-search="ai-based food image verification for online delivery complaint analysis deep learning data scientist pytorch efficientnetv2 onnx fastapi opencv">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="badge badge-rose"><i class="fas fa-image"></i> Deep Learning</span>
+            <span class="tag">Data Scientist</span>
+          </div>
+
+          <h3 class="project-title">AI-Based Food Image Verification for Online Delivery Complaint Analysis</h3>
+          <div class="project-subtitle">Deep learning model and API that screens photos in refund claims</div>
+          <p class="project-summary">Detects food photos where a hair, insect or piece of plastic was digitally pasted in. I found that the dataset could be solved from file headers alone, removed that leak, then trained EfficientNetV2 on clean images. Uncertain photos go to a person.</p>
+
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">86.5%</div>
+              <div class="metric-lbl">Test Accuracy</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">0.937</div>
+              <div class="metric-lbl">Test AUC</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">9,498</div>
+              <div class="metric-lbl">Unseen Photos</div>
+            </div>
+          </div>
+
+          <div class="tech-stack-list">
+            <span class="tag">PyTorch</span>
+            <span class="tag">EfficientNetV2</span>
+            <span class="tag">ONNX</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">OpenCV</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn btn-outline btn-sm" onclick="openProjectModal('food')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
+          <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-food')"><i class="fas fa-scale-balanced"></i> Decision Rule</button>
+          <a href="https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="AI-Based Food Image Verification for Online Delivery Complaint Analysis on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </article>
+
+      <!-- Multi-Agent Research Assistant with Automated Report Review -->
+      <article class="project-card" data-domain="ai" data-search="multi-agent research assistant with automated report review multi-agent ai ai engineer langchain groq tavily beautifulsoup streamlit">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-blue"><i class="fas fa-robot"></i> Multi-Agent AI</span>
-            <span class="tag">LangChain Agents</span>
+            <span class="tag">AI Engineer</span>
           </div>
 
-          <h3 class="project-title">Research Desk: Multi-Agent Assistant</h3>
-          <div class="project-subtitle">Give it a topic, get a reviewed research report</div>
+          <h3 class="project-title">Multi-Agent Research Assistant with Automated Report Review</h3>
+          <div class="project-subtitle">Research Desk: from a topic to a reviewed report</div>
           <p class="project-summary">A search agent finds sources, a reading agent extracts the best page, a writer drafts the report, and a critic scores it and lists what to improve. If a request goes over the model limit, the app shortens its input and retries.</p>
 
           <div class="card-metrics">
@@ -1379,63 +1519,20 @@
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('research')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
           <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-research')"><i class="fas fa-play"></i> Walkthrough</button>
-          <a href="https://github.com/Precipitation-Rain/Multi-Agent-Research-System" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Research Desk: Multi-Agent Assistant on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/Multi-Agent-Research-System" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Multi-Agent Research Assistant with Automated Report Review on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- Fake Food Photo Detector -->
-      <article class="project-card" data-domain="ml ai" data-search="fake food photo detector deep learning computer vision pytorch efficientnetv2 onnx fastapi opencv">
-        <div class="card-top">
-          <div class="card-meta">
-            <span class="badge badge-rose"><i class="fas fa-image"></i> Deep Learning</span>
-            <span class="tag">Computer Vision</span>
-          </div>
-
-          <h3 class="project-title">Fake Food Photo Detector</h3>
-          <div class="project-subtitle">Catches edited photos sent with refund claims</div>
-          <p class="project-summary">Spots food photos where a hair, insect or piece of plastic was digitally pasted in. I found that the original dataset could be solved from file headers alone, fixed that leak, then trained the model on clean images. Uncertain photos go to a person.</p>
-
-          <div class="card-metrics">
-            <div class="metric-cell">
-              <div class="metric-val">86.5%</div>
-              <div class="metric-lbl">Test Accuracy</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">0.937</div>
-              <div class="metric-lbl">Test AUC</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">9,498</div>
-              <div class="metric-lbl">Unseen Photos</div>
-            </div>
-          </div>
-
-          <div class="tech-stack-list">
-            <span class="tag">PyTorch</span>
-            <span class="tag">EfficientNetV2</span>
-            <span class="tag">ONNX</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">OpenCV</span>
-          </div>
-        </div>
-
-        <div class="card-actions">
-          <button class="btn btn-outline btn-sm" onclick="openProjectModal('food')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-food')"><i class="fas fa-scale-balanced"></i> Decision Rule</button>
-          <a href="https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Fake Food Photo Detector on GitHub"><i class="fab fa-github"></i></a>
-        </div>
-      </article>
-
-      <!-- PDF RAG Assistant -->
-      <article class="project-card" data-domain="ai" data-search="pdf rag assistant rag application cited answers langchain chroma minilm groq streamlit">
+      <!-- Document Question Answering with Page-Level Citations -->
+      <article class="project-card" data-domain="ai" data-search="document question answering with page-level citations rag application ai engineer langchain chroma minilm groq streamlit">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-purple"><i class="fas fa-file-pdf"></i> RAG Application</span>
-            <span class="tag">Cited Answers</span>
+            <span class="tag">AI Engineer</span>
           </div>
 
-          <h3 class="project-title">PDF RAG Assistant</h3>
-          <div class="project-subtitle">Ask your PDFs questions and see the source pages</div>
+          <h3 class="project-title">Document Question Answering with Page-Level Citations</h3>
+          <div class="project-subtitle">RAG assistant that answers only from your PDFs</div>
           <p class="project-summary">Answers only from the uploaded documents and shows the file and page behind every answer. If the answer is not there, it says so instead of guessing. Retrieval picks four varied passages, not four near-copies.</p>
 
           <div class="card-metrics">
@@ -1464,20 +1561,63 @@
 
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('pdfrag')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/PDF-RAG-Assistant" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="PDF RAG Assistant on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/PDF-RAG-Assistant" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Document Question Answering with Page-Level Citations on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- College Assistant: RAG with Routing -->
-      <article class="project-card" data-domain="ai" data-search="college assistant: rag with routing rag chatbot langgraph router langgraph faiss minilm groq streamlit">
+      <!-- Pharmacovigilance Signal Detection on FDA Adverse Event Reports -->
+      <article class="project-card" data-domain="ds da" data-search="pharmacovigilance signal detection on fda adverse event reports healthcare data science data scientist python pandas openfda api mysql streamlit">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="badge badge-teal"><i class="fas fa-pills"></i> Healthcare Data Science</span>
+            <span class="tag">Data Scientist</span>
+          </div>
+
+          <h3 class="project-title">Pharmacovigilance Signal Detection on FDA Adverse Event Reports</h3>
+          <div class="project-subtitle">AERS: ranks drug side effects that need a closer look</div>
+          <p class="project-summary">Merges four FDA files covering 385,288 reports, then scores 388K drug-reaction pairs on novelty (checked through the openFDA API), severity and report volume. Analysts confirm, dismiss or escalate each signal in a dashboard.</p>
+
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">385K</div>
+              <div class="metric-lbl">FDA Reports</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">388K</div>
+              <div class="metric-lbl">Pairs Scored</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">4,697</div>
+              <div class="metric-lbl">Drugs Checked</div>
+            </div>
+          </div>
+
+          <div class="tech-stack-list">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">openFDA API</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn btn-outline btn-sm" onclick="openProjectModal('aers')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
+          <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-aers')"><i class="fas fa-calculator"></i> Signal Scorer</button>
+          <a href="https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Pharmacovigilance Signal Detection on FDA Adverse Event Reports on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </article>
+
+      <!-- Agentic RAG Assistant for College Policy and Fee Queries -->
+      <article class="project-card" data-domain="ai" data-search="agentic rag assistant for college policy and fee queries rag chatbot ai engineer langgraph faiss minilm groq streamlit">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-blue"><i class="fas fa-graduation-cap"></i> RAG Chatbot</span>
-            <span class="tag">LangGraph Router</span>
+            <span class="tag">AI Engineer</span>
           </div>
 
-          <h3 class="project-title">College Assistant: RAG with Routing</h3>
-          <div class="project-subtitle">Sends each question to the right college document</div>
+          <h3 class="project-title">Agentic RAG Assistant for College Policy and Fee Queries</h3>
+          <div class="project-subtitle">Routes each question to the right document with LangGraph</div>
           <p class="project-summary">An LLM first decides whether a question is about academics, fees or something general. The graph then searches the matching PDF and writes an answer for the student's own programme.</p>
 
           <div class="card-metrics">
@@ -1507,63 +1647,20 @@
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('college')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
           <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-rag')"><i class="fas fa-route"></i> Try the Router</button>
-          <a href="https://github.com/Precipitation-Rain/Agentic-AI" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="College Assistant: RAG with Routing on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/Agentic-AI" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Agentic RAG Assistant for College Policy and Fee Queries on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- Adverse Event Ranking System (AERS) -->
-      <article class="project-card" data-domain="healthcare bigdata" data-search="adverse event ranking system (aers) healthcare data science fda drug safety python pandas openfda api mysql streamlit">
-        <div class="card-top">
-          <div class="card-meta">
-            <span class="badge badge-teal"><i class="fas fa-pills"></i> Healthcare Data Science</span>
-            <span class="tag">FDA Drug Safety</span>
-          </div>
-
-          <h3 class="project-title">Adverse Event Ranking System (AERS)</h3>
-          <div class="project-subtitle">Drug safety signal scoring with analyst review workflow</div>
-          <p class="project-summary">Merges four FDA files into 1.33M unique reports, then scores 388K drug-reaction pairs on novelty (checked through the openFDA API), severity and report volume. Analysts confirm, dismiss or escalate each signal in a dashboard.</p>
-
-          <div class="card-metrics">
-            <div class="metric-cell">
-              <div class="metric-val">3.8M</div>
-              <div class="metric-lbl">Raw Rows</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">388K</div>
-              <div class="metric-lbl">Scored Pairs</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">1.33M</div>
-              <div class="metric-lbl">Unique Reports</div>
-            </div>
-          </div>
-
-          <div class="tech-stack-list">
-            <span class="tag">Python</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">openFDA API</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">Streamlit</span>
-          </div>
-        </div>
-
-        <div class="card-actions">
-          <button class="btn btn-outline btn-sm" onclick="openProjectModal('aers')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-aers')"><i class="fas fa-calculator"></i> Signal Scorer</button>
-          <a href="https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Adverse Event Ranking System (AERS) on GitHub"><i class="fab fa-github"></i></a>
-        </div>
-      </article>
-
-      <!-- Mental Health Score Predictor -->
-      <article class="project-card" data-domain="ml healthcare" data-search="mental health score predictor machine learning fastapi + ml model scikit-learn random forest fastapi pydantic">
+      <!-- Student Mental Health Score Prediction API -->
+      <article class="project-card" data-domain="ds" data-search="student mental health score prediction api machine learning data scientist scikit-learn random forest fastapi pydantic">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-emerald"><i class="fas fa-heart-pulse"></i> Machine Learning</span>
-            <span class="tag">FastAPI + ML Model</span>
+            <span class="tag">Data Scientist</span>
           </div>
 
-          <h3 class="project-title">Mental Health Score Predictor</h3>
-          <div class="project-subtitle">Predicts a student's score from daily habits</div>
+          <h3 class="project-title">Student Mental Health Score Prediction API</h3>
+          <div class="project-subtitle">Regression model served through FastAPI</div>
           <p class="project-summary">A full scikit-learn pipeline trained on 5,000 student records. The random forest explains 88% of the variation in unseen test data, against 74% for linear regression, and is served through a FastAPI endpoint.</p>
 
           <div class="card-metrics">
@@ -1591,62 +1688,20 @@
 
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('mental')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/Metal-Health-Predictor" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Mental Health Score Predictor on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/Metal-Health-Predictor" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Student Mental Health Score Prediction API on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- LangGraph Agent Workflows -->
-      <article class="project-card" data-domain="ai" data-search="langgraph agent workflows agentic ai langgraph patterns langgraph langchain tavily hugging face groq">
-        <div class="card-top">
-          <div class="card-meta">
-            <span class="badge badge-purple"><i class="fas fa-diagram-project"></i> Agentic AI</span>
-            <span class="tag">LangGraph Patterns</span>
-          </div>
-
-          <h3 class="project-title">LangGraph Agent Workflows</h3>
-          <div class="project-subtitle">Four core patterns for building AI agents</div>
-          <p class="project-summary">Working examples of sequential, parallel, conditional and iterative graphs. They include a three-way content safety check that runs in parallel, and a writer that redrafts a post using a reviewer's feedback.</p>
-
-          <div class="card-metrics">
-            <div class="metric-cell">
-              <div class="metric-val">4</div>
-              <div class="metric-lbl">Workflow Patterns</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">3</div>
-              <div class="metric-lbl">Parallel Checks</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">Loop</div>
-              <div class="metric-lbl">Writer + Reviewer</div>
-            </div>
-          </div>
-
-          <div class="tech-stack-list">
-            <span class="tag">LangGraph</span>
-            <span class="tag">LangChain</span>
-            <span class="tag">Tavily</span>
-            <span class="tag">Hugging Face</span>
-            <span class="tag">Groq</span>
-          </div>
-        </div>
-
-        <div class="card-actions">
-          <button class="btn btn-outline btn-sm" onclick="openProjectModal('workflows')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/Agentic-AI" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="LangGraph Agent Workflows on GitHub"><i class="fab fa-github"></i></a>
-        </div>
-      </article>
-
-      <!-- US Road Accidents: EDA + Dashboard -->
-      <article class="project-card" data-domain="bigdata" data-search="us road accidents: eda + dashboard large-scale eda 7.7m records pandas duckdb plotly seaborn streamlit">
+      <!-- US Road Accident Analysis: 7.7M Records, 2016 to 2023 -->
+      <article class="project-card" data-domain="da" data-search="us road accident analysis: 7.7m records, 2016 to 2023 large-scale eda data analyst pandas duckdb plotly seaborn streamlit">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-rose"><i class="fas fa-car-crash"></i> Large-Scale EDA</span>
-            <span class="tag">7.7M Records</span>
+            <span class="tag">Data Analyst</span>
           </div>
 
-          <h3 class="project-title">US Road Accidents: EDA + Dashboard</h3>
-          <div class="project-subtitle">Finding patterns in 7.7 million accident records</div>
+          <h3 class="project-title">US Road Accident Analysis: 7.7M Records, 2016 to 2023</h3>
+          <div class="project-subtitle">Data cleaning, exploratory analysis and a six-page dashboard</div>
           <p class="project-summary">Cleaned and explored accident records across 49 states in Pandas, then built a six-page dashboard that queries the full dataset with DuckDB. Ten states hold 68% of all accidents, and 80% of accidents are Severity 2.</p>
 
           <div class="card-metrics">
@@ -1676,21 +1731,21 @@
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('accidents')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
           <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-accidents')"><i class="fas fa-table"></i> Data Explorer</button>
-          <a href="https://github.com/Precipitation-Rain/US-Accidents-Case-Study" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="US Road Accidents: EDA + Dashboard on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/US-Accidents-Case-Study" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="US Road Accident Analysis: 7.7M Records, 2016 to 2023 on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- NYC 311 Service Requests -->
-      <article class="project-card" data-domain="bigdata" data-search="nyc 311 service requests data engineering 21.7m records duckdb sql parquet python">
+      <!-- NYC 311 Service Requests: 21.7M-Row Data Quality Pipeline -->
+      <article class="project-card" data-domain="da" data-search="nyc 311 service requests: 21.7m-row data quality pipeline data engineering data analyst duckdb sql parquet python">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-amber"><i class="fas fa-city"></i> Data Engineering</span>
-            <span class="tag">21.7M Records</span>
+            <span class="tag">Data Analyst</span>
           </div>
 
-          <h3 class="project-title">NYC 311 Service Requests</h3>
-          <div class="project-subtitle">Cleaning a dataset too big for ordinary tools</div>
-          <p class="project-summary">Converted a huge city complaints file to Parquet and cleaned all 41 columns with DuckDB and SQL, fixing missing values, invalid codes, wrong dates and inconsistent text.</p>
+          <h3 class="project-title">NYC 311 Service Requests: 21.7M-Row Data Quality Pipeline</h3>
+          <div class="project-subtitle">SQL cleaning at a size Pandas struggles with</div>
+          <p class="project-summary">Profiled all 41 columns of a huge city complaints file, then cleaned it with DuckDB and SQL: missing values, junk codes, impossible dates and inconsistent text. Estimated values are flagged, so nothing is hidden. Analysis is the next stage.</p>
 
           <div class="card-metrics">
             <div class="metric-cell">
@@ -1699,7 +1754,7 @@
             </div>
             <div class="metric-cell">
               <div class="metric-val">41</div>
-              <div class="metric-lbl">Columns</div>
+              <div class="metric-lbl">Columns Profiled</div>
             </div>
             <div class="metric-cell">
               <div class="metric-val">4</div>
@@ -1717,103 +1772,20 @@
 
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('nyc')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="NYC 311 Service Requests on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="NYC 311 Service Requests: 21.7M-Row Data Quality Pipeline on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- Maasuraksha: Maternal Health Risk -->
-      <article class="project-card" data-domain="ml healthcare" data-search="maasuraksha: maternal health risk machine learning xgboost classifier xgboost scikit-learn pandas streamlit">
-        <div class="card-top">
-          <div class="card-meta">
-            <span class="badge badge-emerald"><i class="fas fa-person-pregnant"></i> Machine Learning</span>
-            <span class="tag">XGBoost Classifier</span>
-          </div>
-
-          <h3 class="project-title">Maasuraksha: Maternal Health Risk</h3>
-          <div class="project-subtitle">Sorts pregnancy risk into low, mid or high</div>
-          <p class="project-summary">Uses six basic health readings, such as blood pressure and blood sugar, to flag possible risk early. XGBoost reached 87% accuracy on 203 test records. A learning project, not a medical tool.</p>
-
-          <div class="card-metrics">
-            <div class="metric-cell">
-              <div class="metric-val">87%</div>
-              <div class="metric-lbl">Test Accuracy</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">6</div>
-              <div class="metric-lbl">Health Readings</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">3</div>
-              <div class="metric-lbl">Risk Levels</div>
-            </div>
-          </div>
-
-          <div class="tech-stack-list">
-            <span class="tag">XGBoost</span>
-            <span class="tag">Scikit-learn</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">Streamlit</span>
-          </div>
-        </div>
-
-        <div class="card-actions">
-          <button class="btn btn-outline btn-sm" onclick="openProjectModal('maa')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/Maasuraksha1.0" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Maasuraksha: Maternal Health Risk on GitHub"><i class="fab fa-github"></i></a>
-        </div>
-      </article>
-
-      <!-- PrivacyLens: Website Privacy Scores -->
-      <article class="project-card" data-domain="ai bigdata" data-search="privacylens: website privacy scores ai + analytics llm chatbot python pandas plotly groq llm streamlit">
-        <div class="card-top">
-          <div class="card-meta">
-            <span class="badge badge-teal"><i class="fas fa-shield-halved"></i> AI + Analytics</span>
-            <span class="tag">LLM Chatbot</span>
-          </div>
-
-          <h3 class="project-title">PrivacyLens: Website Privacy Scores</h3>
-          <div class="project-subtitle">Shows how much a website tracks you</div>
-          <p class="project-summary">Scores 10,000 websites from 0 to 100 using real tracking data, compares each with its category, and includes an AI chatbot that explains the result in plain language.</p>
-
-          <div class="card-metrics">
-            <div class="metric-cell">
-              <div class="metric-val">10K</div>
-              <div class="metric-lbl">Websites</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">0-100</div>
-              <div class="metric-lbl">Risk Score</div>
-            </div>
-            <div class="metric-cell">
-              <div class="metric-val">5</div>
-              <div class="metric-lbl">Risk Tiers</div>
-            </div>
-          </div>
-
-          <div class="tech-stack-list">
-            <span class="tag">Python</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">Plotly</span>
-            <span class="tag">Groq LLM</span>
-            <span class="tag">Streamlit</span>
-          </div>
-        </div>
-
-        <div class="card-actions">
-          <button class="btn btn-outline btn-sm" onclick="openProjectModal('privacy')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/Privacy-Data-Exposer" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="PrivacyLens: Website Privacy Scores on GitHub"><i class="fab fa-github"></i></a>
-        </div>
-      </article>
-
-      <!-- FinSight: Banking Analytics Platform -->
-      <article class="project-card" data-domain="bi bigdata" data-search="finsight: banking analytics platform financial analytics 8-page power bi power bi dax python pandas rfm">
+      <!-- Banking Customer Segmentation and Transaction Analytics -->
+      <article class="project-card" data-domain="live da" data-search="banking customer segmentation and transaction analytics financial analytics data analyst power bi dax python pandas rfm">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-amber"><i class="fas fa-coins"></i> Financial Analytics</span>
-            <span class="tag">8-Page Power BI</span>
+            <span class="tag">Data Analyst</span>
           </div>
 
-          <h3 class="project-title">FinSight: Banking Analytics Platform</h3>
-          <div class="project-subtitle">Customer segmentation and an 8-page Power BI dashboard</div>
+          <h3 class="project-title">Banking Customer Segmentation and Transaction Analytics</h3>
+          <div class="project-subtitle">FinSight: RFM analysis and an 8-page Power BI dashboard</div>
           <p class="project-summary">Groups customers by how recently, how often and how much they spend. The top segment is 28% of active customers but brings in 52% of total spend. Eight dashboard pages drill down to single transactions.</p>
 
           <div class="card-metrics">
@@ -1843,20 +1815,206 @@
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('finsight')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
           <button class="btn btn-secondary btn-sm" onclick="switchLabTab('tab-finsight')"><i class="fas fa-desktop"></i> KPI Demo</button>
-          <a href="https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="FinSight: Banking Analytics Platform on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Banking Customer Segmentation and Transaction Analytics on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+        <a class="live-link" href="https://youtu.be/THqSBeTIzoU" target="_blank" rel="noopener">
+          <span class="live-dot"></span>
+          <span><strong>Demo video</strong> <span class="live-url">youtu.be/THqSBeTIzoU</span></span>
+          <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <!-- Website Tracking Risk Scoring with an LLM Assistant -->
+      <article class="project-card" data-domain="live da ai" data-search="website tracking risk scoring with an llm assistant ai + analytics data analyst python pandas plotly groq llm streamlit">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="badge badge-teal"><i class="fas fa-shield-halved"></i> AI + Analytics</span>
+            <span class="tag">Data Analyst</span>
+          </div>
+
+          <h3 class="project-title">Website Tracking Risk Scoring with an LLM Assistant</h3>
+          <div class="project-subtitle">PrivacyLens: how much does a website track you?</div>
+          <p class="project-summary">Scores 10,000 websites from 0 to 100 using real tracking data, compares each with its category, and includes an AI chatbot that explains the result in plain language.</p>
+
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">10K</div>
+              <div class="metric-lbl">Websites</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">0-100</div>
+              <div class="metric-lbl">Risk Score</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">5</div>
+              <div class="metric-lbl">Risk Tiers</div>
+            </div>
+          </div>
+
+          <div class="tech-stack-list">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Plotly</span>
+            <span class="tag">Groq LLM</span>
+            <span class="tag">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn btn-outline btn-sm" onclick="openProjectModal('privacy')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
+          <a href="https://github.com/Precipitation-Rain/Privacy-Data-Exposer" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Website Tracking Risk Scoring with an LLM Assistant on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+        <a class="live-link" href="https://privacylens.streamlit.app/" target="_blank" rel="noopener">
+          <span class="live-dot"></span>
+          <span><strong>Live app</strong> <span class="live-url">privacylens.streamlit.app</span><small>May need a minute to wake up</small></span>
+          <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <!-- LangGraph Workflow Patterns for LLM Agents -->
+      <article class="project-card" data-domain="ai" data-search="langgraph workflow patterns for llm agents agentic ai ai engineer langgraph langchain tavily hugging face groq">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="badge badge-purple"><i class="fas fa-diagram-project"></i> Agentic AI</span>
+            <span class="tag">AI Engineer</span>
+          </div>
+
+          <h3 class="project-title">LangGraph Workflow Patterns for LLM Agents</h3>
+          <div class="project-subtitle">Sequential, parallel, conditional and iterative graphs</div>
+          <p class="project-summary">Working examples of sequential, parallel, conditional and iterative graphs. They include a three-way content safety check that runs in parallel, and a writer that redrafts a post using a reviewer's feedback.</p>
+
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">4</div>
+              <div class="metric-lbl">Workflow Patterns</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">3</div>
+              <div class="metric-lbl">Parallel Checks</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">Loop</div>
+              <div class="metric-lbl">Writer + Reviewer</div>
+            </div>
+          </div>
+
+          <div class="tech-stack-list">
+            <span class="tag">LangGraph</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">Tavily</span>
+            <span class="tag">Hugging Face</span>
+            <span class="tag">Groq</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn btn-outline btn-sm" onclick="openProjectModal('workflows')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
+          <a href="https://github.com/Precipitation-Rain/Agentic-AI" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="LangGraph Workflow Patterns for LLM Agents on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- Electric Vehicle Dashboard -->
-      <article class="project-card" data-domain="bi bigdata" data-search="electric vehicle dashboard market analytics tableau tableau python pandas plotly">
+      <!-- Maternal Health Risk Classification -->
+      <article class="project-card" data-domain="live ds" data-search="maternal health risk classification machine learning data scientist xgboost scikit-learn pandas streamlit">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="badge badge-emerald"><i class="fas fa-person-pregnant"></i> Machine Learning</span>
+            <span class="tag">Data Scientist</span>
+          </div>
+
+          <h3 class="project-title">Maternal Health Risk Classification</h3>
+          <div class="project-subtitle">Maasuraksha: low, mid or high risk from basic readings</div>
+          <p class="project-summary">Compares XGBoost with Extra Trees on six health readings and four engineered features, then serves the model in an app. Many records in the public dataset repeat, so I treat its accuracy as a learning result. Not a medical tool.</p>
+
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">1,014</div>
+              <div class="metric-lbl">Records</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">10</div>
+              <div class="metric-lbl">Model Inputs</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">3</div>
+              <div class="metric-lbl">Risk Levels</div>
+            </div>
+          </div>
+
+          <div class="tech-stack-list">
+            <span class="tag">XGBoost</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn btn-outline btn-sm" onclick="openProjectModal('maa')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
+          <a href="https://github.com/Precipitation-Rain/Maasuraksha1.0" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Maternal Health Risk Classification on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+        <a class="live-link" href="https://maasuraksha1771-7701.streamlit.app/" target="_blank" rel="noopener">
+          <span class="live-dot"></span>
+          <span><strong>Live app</strong> <span class="live-url">maasuraksha1771-7701.streamlit.app</span><small>May need a minute to wake up</small></span>
+          <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <!-- Multi-Turn Conversational Assistant -->
+      <article class="project-card" data-domain="live ai" data-search="multi-turn conversational assistant conversational ai ai engineer python groq llama 3.3 streamlit">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="badge badge-blue"><i class="fas fa-comments"></i> Conversational AI</span>
+            <span class="tag">AI Engineer</span>
+          </div>
+
+          <h3 class="project-title">Multi-Turn Conversational Assistant</h3>
+          <div class="project-subtitle">LLM chatbot that keeps the full conversation in memory</div>
+          <p class="project-summary">A multi-turn assistant on a fast hosted LLM. A system prompt sets how it behaves, and session memory keeps the full conversation going while the app refreshes.</p>
+
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">Multi</div>
+              <div class="metric-lbl">Turn Memory</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">70B</div>
+              <div class="metric-lbl">LLaMA Model</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">Live</div>
+              <div class="metric-lbl">On Streamlit</div>
+            </div>
+          </div>
+
+          <div class="tech-stack-list">
+            <span class="tag">Python</span>
+            <span class="tag">Groq</span>
+            <span class="tag">LLaMA 3.3</span>
+            <span class="tag">Streamlit</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn btn-outline btn-sm" onclick="openProjectModal('chatbot')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
+          <a href="https://github.com/Precipitation-Rain/General-Chatbot" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Multi-Turn Conversational Assistant on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+        <a class="live-link" href="https://generalchatbot1771.streamlit.app/" target="_blank" rel="noopener">
+          <span class="live-dot"></span>
+          <span><strong>Live app</strong> <span class="live-url">generalchatbot1771.streamlit.app</span><small>May need a minute to wake up</small></span>
+          <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </article>
+
+      <!-- Electric Vehicle Adoption Dashboard -->
+      <article class="project-card" data-domain="da" data-search="electric vehicle adoption dashboard market analytics data analyst tableau python pandas plotly">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-emerald"><i class="fas fa-charging-station"></i> Market Analytics</span>
-            <span class="tag">Tableau</span>
+            <span class="tag">Data Analyst</span>
           </div>
 
-          <h3 class="project-title">Electric Vehicle Dashboard</h3>
-          <div class="project-subtitle">How fast EVs are growing and who leads</div>
+          <h3 class="project-title">Electric Vehicle Adoption Dashboard</h3>
+          <div class="project-subtitle">Tableau dashboard with every KPI cross-checked in Pandas</div>
           <p class="project-summary">An interactive Tableau dashboard on registered electric vehicles, mostly in Washington State, with every KPI cross-checked in Pandas. Tesla holds about 46% of the total, five times more than second-placed Nissan.</p>
 
           <div class="card-metrics">
@@ -1884,19 +2042,19 @@
 
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('ev')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/Electric-Vehicle-Dashboard" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Electric Vehicle Dashboard on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/Electric-Vehicle-Dashboard" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Electric Vehicle Adoption Dashboard on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
 
-      <!-- Meta Ad Performance Dashboard -->
-      <article class="project-card" data-domain="bi" data-search="meta ad performance dashboard digital marketing star schema model power bi mysql python plotly">
+      <!-- Meta Ads Funnel Performance Dashboard -->
+      <article class="project-card" data-domain="da" data-search="meta ads funnel performance dashboard digital marketing data analyst power bi mysql python plotly">
         <div class="card-top">
           <div class="card-meta">
             <span class="badge badge-purple"><i class="fas fa-bullhorn"></i> Digital Marketing</span>
-            <span class="tag">Star Schema Model</span>
+            <span class="tag">Data Analyst</span>
           </div>
 
-          <h3 class="project-title">Meta Ad Performance Dashboard</h3>
+          <h3 class="project-title">Meta Ads Funnel Performance Dashboard</h3>
           <div class="project-subtitle">Where the ad funnel loses buyers</div>
           <p class="project-summary">Analyses 340K ad impressions from Facebook and Instagram. Nearly 12% of impressions get a click, but only 0.6% end in a purchase, so the biggest loss comes after the click.</p>
 
@@ -1925,10 +2083,53 @@
 
         <div class="card-actions">
           <button class="btn btn-outline btn-sm" onclick="openProjectModal('metaad')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
-          <a href="https://github.com/Precipitation-Rain/Meta-Ad-Performance-Dashboard" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Meta Ad Performance Dashboard on GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://github.com/Precipitation-Rain/Meta-Ad-Performance-Dashboard" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Meta Ads Funnel Performance Dashboard on GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </article>
+
+      <!-- Point-in-Time Feature Pipeline for Churn Modelling -->
+      <article class="project-card" data-domain="ds da" data-search="point-in-time feature pipeline for churn modelling ml engineering data scientist duckdb sql python pandas pytest">
+        <div class="card-top">
+          <div class="card-meta">
+            <span class="badge badge-teal"><i class="fas fa-gears"></i> ML Engineering</span>
+            <span class="tag">Data Scientist</span>
+          </div>
+
+          <h3 class="project-title">Point-in-Time Feature Pipeline for Churn Modelling</h3>
+          <div class="project-subtitle">72-hour challenge, built with AI assistance</div>
+          <p class="project-summary">Builds ten customer features as they looked on any past date, so a model never sees the future. I planned, ran and tested it; the code was written with Claude Code, as documented in the repo.</p>
+
+          <div class="card-metrics">
+            <div class="metric-cell">
+              <div class="metric-val">40</div>
+              <div class="metric-lbl">Automated Tests</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">10</div>
+              <div class="metric-lbl">ML Features</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">100K</div>
+              <div class="metric-lbl">Row Scale Test</div>
+            </div>
+          </div>
+
+          <div class="tech-stack-list">
+            <span class="tag">DuckDB</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">pytest</span>
+          </div>
+        </div>
+
+        <div class="card-actions">
+          <button class="btn btn-outline btn-sm" onclick="openProjectModal('pipeline')"><i class="fas fa-diagram-project"></i> Deep Dive</button>
+          <a href="https://github.com/Precipitation-Rain/Yottaflex-72-Hrs-Challenge" target="_blank" rel="noopener" class="social-btn" title="View Source Repo" aria-label="Point-in-Time Feature Pipeline for Churn Modelling on GitHub"><i class="fab fa-github"></i></a>
         </div>
       </article>
     </div>
+    <div class="more-row"><button type="button" class="btn btn-secondary" id="showMore">Show all 16 projects</button></div>
   </section>
 
   <!-- ==========================================================================
@@ -1948,7 +2149,7 @@
         <div class="lab-nav">
           <button class="lab-tab active" onclick="showLabPane('tab-rag', this)"><i class="fas fa-route"></i> 1. RAG Question Router</button>
           <button class="lab-tab" onclick="showLabPane('tab-research', this)"><i class="fas fa-robot"></i> 2. AI Research Team</button>
-          <button class="lab-tab" onclick="showLabPane('tab-food', this)"><i class="fas fa-image"></i> 3. Fake Photo Decision</button>
+          <button class="lab-tab" onclick="showLabPane('tab-food', this)"><i class="fas fa-image"></i> 3. Food Image Verification</button>
           <button class="lab-tab" onclick="showLabPane('tab-aers', this)"><i class="fas fa-pills"></i> 4. Drug Safety Scorer</button>
           <button class="lab-tab" onclick="showLabPane('tab-accidents', this)"><i class="fas fa-car-crash"></i> 5. US Accidents Data</button>
           <button class="lab-tab" onclick="showLabPane('tab-finsight', this)"><i class="fas fa-chart-line"></i> 6. FinSight KPIs</button>
@@ -1959,7 +2160,7 @@
           <!-- DEMO PANE: RAG Router -->
           <div id="tab-rag" class="demo-pane active">
             <div style="margin-bottom: 1.5rem;">
-              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: #6db8d8;">RAG Question Router</h4>
+              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--c-sky);">RAG Question Router</h4>
               <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">Pick a question to see the path it takes through my College Assistant graph. This shows the routing only and does not call a live model.</p>
             </div>
             <div class="input-group" style="margin-bottom: 1.25rem;">
@@ -1976,7 +2177,7 @@
           <!-- DEMO PANE: AERS Calculator -->
           <div id="tab-aers" class="demo-pane">
             <div style="margin-bottom: 1.5rem;">
-              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: #6db8d8;">
+              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--c-sky);">
                 Drug Safety Signal Scorer
               </h4>
               <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">
@@ -2010,7 +2211,7 @@
                 <input type="range" class="range-slider" min="2" max="10" step="0.1" value="8.2" id="sliderAersSev" oninput="calcAersSignal()">
               </div>
               <div class="input-group">
-                <label>Total reports in dataset:</label>
+                <label>Report rows in dataset:</label>
                 <input type="text" class="select-input" value="1,300,000" readonly style="color: var(--text-dim);">
               </div>
             </div>
@@ -2018,12 +2219,12 @@
             <div class="calc-result-box">
               <div class="result-score-circle">
                 <div class="score-big" id="aersFinalScore">7.84</div>
-                <div class="score-status" id="aersStatus" style="color: #fb7185;">HIGH RISK SIGNAL</div>
+                <div class="score-status" id="aersStatus" style="color: var(--c-rose);">HIGH RISK SIGNAL</div>
               </div>
               <div class="result-details">
                 <div class="detail-row">
                   <span>PRR (how much more often than expected):</span>
-                  <span class="val" id="aersPrrVal" style="color:#2dd4bf;">101.11×</span>
+                  <span class="val" id="aersPrrVal" style="color:var(--c-teal);">101.11×</span>
                 </div>
                 <div class="detail-row">
                   <span>Novelty score (40% weight):</span>
@@ -2039,7 +2240,7 @@
                 </div>
                 <div class="detail-row">
                   <span>Recommended action:</span>
-                  <span class="val" id="aersRecVal" style="color: #fb7185;">Escalate to Medical Officer</span>
+                  <span class="val" id="aersRecVal" style="color: var(--c-rose);">Escalate to Medical Officer</span>
                 </div>
               </div>
             </div>
@@ -2048,8 +2249,8 @@
           <!-- DEMO PANE: Fake Photo Decision -->
           <div id="tab-food" class="demo-pane">
             <div style="margin-bottom: 1.5rem;">
-              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: #6db8d8;">Fake Photo Decision Rule</h4>
-              <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">The model gives each photo a probability of being edited. Move the slider to see what the system does with it. These are the real cut-offs from my detector.</p>
+              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--c-sky);">Food Image Verification: Decision Rule</h4>
+              <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">The model gives each photo a probability of being edited. Move the slider to see what the system does with it. These are the real cut-offs from my project.</p>
             </div>
             <div class="input-group" style="margin-bottom: 1.25rem;">
               <label for="sliderFood">Probability the photo was edited: <span id="valFood">0.62</span></label>
@@ -2072,7 +2273,7 @@
           <!-- DEMO PANE 3: FinSight Dynamic Slicer -->
           <div id="tab-finsight" class="demo-pane">
             <div style="margin-bottom: 1.5rem;">
-              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: #6db8d8;">
+              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--c-sky);">
                 FinSight Dashboard: Key Numbers
               </h4>
               <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">
@@ -2093,25 +2294,25 @@
 
             <div class="calc-result-box" style="grid-template-columns: 1fr;">
               <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; text-align: center;">
-                <div style="background: rgba(255,255,255,0.03); padding: 1rem; border-radius: 8px;">
+                <div style="background: rgba(var(--ink), 0.03); padding: 1rem; border-radius: 8px;">
                   <div style="font-size: 0.72rem; color: var(--text-dim);" id="biKpi1Lbl">TOTAL AMOUNT</div>
-                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:#6db8d8;" id="biKpi1Val">₹455.53M</div>
-                  <div style="font-size: 0.7rem; color:#34d399;">All transactions</div>
+                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:var(--c-sky);" id="biKpi1Val">₹455.53M</div>
+                  <div style="font-size: 0.7rem; color:var(--c-emerald);">All transactions</div>
                 </div>
-                <div style="background: rgba(255,255,255,0.03); padding: 1rem; border-radius: 8px;">
+                <div style="background: rgba(var(--ink), 0.03); padding: 1rem; border-radius: 8px;">
                   <div style="font-size: 0.72rem; color: var(--text-dim);">CHAMPIONS COUNT</div>
-                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:#c084fc;">1,132</div>
+                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:var(--c-purple);">1,132</div>
                   <div style="font-size: 0.7rem; color:var(--text-muted);">28.5% of Active</div>
                 </div>
-                <div style="background: rgba(255,255,255,0.03); padding: 1rem; border-radius: 8px;">
+                <div style="background: rgba(var(--ink), 0.03); padding: 1rem; border-radius: 8px;">
                   <div style="font-size: 0.72rem; color: var(--text-dim);">FAILURE RATE</div>
-                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:#fb7185;">10.19%</div>
-                  <div style="font-size: 0.7rem; color:#fb7185;">5,096 Failed</div>
+                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:var(--c-rose);">10.19%</div>
+                  <div style="font-size: 0.7rem; color:var(--c-rose);">5,096 Failed</div>
                 </div>
-                <div style="background: rgba(255,255,255,0.03); padding: 1rem; border-radius: 8px;">
+                <div style="background: rgba(var(--ink), 0.03); padding: 1rem; border-radius: 8px;">
                   <div style="font-size: 0.72rem; color: var(--text-dim);">MOST RELIABLE CHANNEL</div>
-                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:#2dd4bf;">Net Banking</div>
-                  <div style="font-size: 0.7rem; color:#34d399;">9.59% Lowest Fail</div>
+                  <div style="font-family: var(--font-heading); font-size: 1.4rem; font-weight:700; color:var(--c-teal);">Net Banking</div>
+                  <div style="font-size: 0.7rem; color:var(--c-emerald);">9.59% Lowest Fail</div>
                 </div>
               </div>
             </div>
@@ -2121,7 +2322,7 @@
           <div id="tab-research" class="demo-pane">
             <div style="margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center;">
               <div>
-                <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: #6db8d8;">
+                <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--c-sky);">
                   AI Research Team: Walkthrough
                 </h4>
                 <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">
@@ -2142,7 +2343,7 @@
           <!-- DEMO PANE 5: US Accidents Pattern Matrix -->
           <div id="tab-accidents" class="demo-pane">
             <div style="margin-bottom: 1.5rem;">
-              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: #6db8d8;">
+              <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--c-sky);">
                 US Accidents: Real Counts
               </h4>
               <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.2rem;">
@@ -2181,7 +2382,7 @@
               <div class="result-details" style="grid-column: 1 / -1;">
                 <div class="detail-row">
                   <span>Accidents in this state:</span>
-                  <span class="val" id="accFilterCount" style="color:#6db8d8;">1,900,000 Records</span>
+                  <span class="val" id="accFilterCount" style="color:var(--c-sky);">1,900,000 Records</span>
                 </div>
                 <div class="detail-row">
                   <span>In this weather, nationwide:</span>
@@ -2189,7 +2390,7 @@
                 </div>
                 <div class="detail-row">
                   <span>At this time of day, nationwide:</span>
-                  <span class="val" id="accDomainInsight" style="color:#fbbf24;">Clear weather has highest volume, but nighttime & humidity amplify Severity 3 & 4.</span>
+                  <span class="val" id="accDomainInsight" style="color:var(--c-amber);">Clear weather has highest volume, but nighttime & humidity amplify Severity 3 & 4.</span>
                 </div>
               </div>
             </div>
@@ -2197,6 +2398,27 @@
 
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="languages" class="lang-section">
+    <div class="container">
+    <div class="section-header">
+      <div class="section-subtitle">Languages</div>
+      <h2 class="section-title">The languages I think in</h2>
+      <p class="section-desc">Pick one to read real code from my own repositories.</p>
+    </div>
+    <div class="lang-wrap">
+      <div class="lang-list">
+        <button type="button" class="lang-btn" data-lang="py" aria-pressed="true"><span class="lang-name">Python</span><span class="lang-use">My main language: AI agents, models, APIs and analysis across 33 repositories.</span></button>
+        <button type="button" class="lang-btn" data-lang="sql" aria-pressed="false"><span class="lang-name">SQL</span><span class="lang-use">Cleaning 21.7M rows, building ML features, and powering dashboards with DuckDB and MySQL.</span></button>
+        <button type="button" class="lang-btn" data-lang="cpp" aria-pressed="false"><span class="lang-name">C++</span><span class="lang-use">Data structures and algorithms, with 226 practice programs on GitHub.</span></button>
+      </div>
+      <div class="code-window">
+        <div class="code-head"><span id="codeFile"></span><a id="codeLink" href="#" target="_blank" rel="noopener">See the repo</a></div>
+        <pre id="codeBody"></pre>
+      </div>
+    </div>
     </div>
   </section>
 
@@ -2301,6 +2523,53 @@
     </div>
   </section>
 
+  <section id="achievements" class="win-section">
+    <div class="container">
+    <div class="section-header">
+      <div class="section-subtitle">Achievements</div>
+      <h2 class="section-title">Work I'm proud of</h2>
+      <p class="section-desc">Results you can check for yourself.</p>
+    </div>
+    <div class="win-grid">
+      <article class="win-card">
+        <div class="win-big">9.20</div>
+        <h3 class="win-title">CGPA in CSE (AI & ML)</h3>
+        <p class="win-text">Final year at Rajarambapu Institute of Technology.</p>
+      </article>
+      <article class="win-card">
+        <div class="win-big">100% → 50.9%</div>
+        <h3 class="win-title">Caught a hidden data leak</h3>
+        <p class="win-text">A model could score 100% on my photo dataset without looking at a single photo. I proved it, fixed it, then retrained honestly.</p>
+        <a class="win-link" href="https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection" target="_blank" rel="noopener">See how I found it</a>
+      </article>
+      <article class="win-card">
+        <div class="win-big">21.7M rows</div>
+        <h3 class="win-title">Cleaned in SQL on one machine</h3>
+        <p class="win-text">New York City complaint records, checked for completeness, validity, accuracy and consistency.</p>
+        <a class="win-link" href="https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study" target="_blank" rel="noopener">See the cleaning steps</a>
+      </article>
+      <article class="win-card">
+        <div class="win-big">GSoC 2026</div>
+        <h3 class="win-title">Open-source proposal</h3>
+        <p class="win-text">Proposed a new data reader to the TARDIS astronomy project, with a pull request for a Google Summer of Code idea.</p>
+        <a class="win-link" href="https://github.com/tardis-sn/carsus/pull/475" target="_blank" rel="noopener">See the pull request</a>
+      </article>
+      <article class="win-card">
+        <div class="win-big">9 apps</div>
+        <h3 class="win-title">Deployed for anyone to use</h3>
+        <p class="win-text">Three are linked under their projects above. Also live: <a href="https://movierecommendationsystem1771.streamlit.app/" target="_blank" rel="noopener">Movie Recommender</a>, <a href="https://laptoppricepredator1771.streamlit.app/" target="_blank" rel="noopener">Laptop Price Predictor</a>, <a href="https://email-sms-spam-classifier1771.streamlit.app/" target="_blank" rel="noopener">Spam Classifier</a>, <a href="https://whatsappchatanalysis1771.streamlit.app/" target="_blank" rel="noopener">WhatsApp Chat Analyzer</a>, <a href="https://plotlydashboard1771.streamlit.app/" target="_blank" rel="noopener">Superstore Dashboard</a>, <a href="https://weatherdataa.streamlit.app/" target="_blank" rel="noopener">Weather Data Collector</a>.</p>
+      </article>
+      <article class="win-card">
+        <div class="win-big">226</div>
+        <h3 class="win-title">C++ programs written</h3>
+        <p class="win-text">Data structures and algorithms, from the basics through recursion and hashing.</p>
+        <a class="win-link" href="https://github.com/Precipitation-Rain/DSA" target="_blank" rel="noopener">See the code</a>
+      </article>
+      <!-- To add a certificate: copy one win-card block above and change its text and link. -->
+    </div>
+    </div>
+  </section>
+
   <!-- ==========================================================================
        CONTACT SECTION
        ========================================================================== -->
@@ -2309,7 +2578,7 @@
       <div class="contact-info">
         <div>
           <div class="section-subtitle">Let's Connect</div>
-          <h2 class="section-title">Interested in Working Together?</h2>
+          <h2 class="section-title">Hiring? Let's talk.</h2>
           <p class="section-desc" style="margin-top: 0.5rem;">
             I'm open to internships and entry-level roles in data science, AI engineering and data analysis. Send me a message or connect on LinkedIn.
           </p>
@@ -2367,12 +2636,12 @@
           </div>
           <div class="form-group">
             <label style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted);">MESSAGE CONTENT</label>
-            <textarea required class="form-input" placeholder="Hi Rajvardhan, I looked at your Research Desk and photo detector projects..."></textarea>
+            <textarea required class="form-input" placeholder="Hi Rajvardhan, I looked at your Research Desk and food image verification projects..."></textarea>
           </div>
           <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
             <i class="far fa-paper-plane"></i> Write in My Email App
           </button>
-          <div id="formMsg" style="display: none; font-size: 0.82rem; margin-top: 0.8rem; text-align: center; color: #34d399;">Your email app should open with this message. Press send there. If nothing opens, use the email address shown on this page.</div>
+          <div id="formMsg" style="display: none; font-size: 0.82rem; margin-top: 0.8rem; text-align: center; color: var(--c-emerald);">Your email app should open with this message. Press send there. If nothing opens, use the email address shown on this page.</div>
         </form>
       </div>
     </div>
@@ -2400,7 +2669,7 @@
   <div id="modalOverlay" class="modal-overlay" onclick="closeModalOnOverlay(event)">
     <div class="modal-content">
       <div class="modal-header">
-        <h3 id="modalTitle" class="modal-title">Project Architecture & Methodological Deep Dive</h3>
+        <h3 id="modalTitle" class="modal-title">Project deep dive</h3>
         <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
       </div>
       <div class="modal-body" id="modalBody">
@@ -2417,131 +2686,197 @@
        PROJECT DATA DICTIONARY
        ========================================================================== */
     const PROJECT_DETAILS = {
-      "research": {
-        "title": "Research Desk: Multi-Agent Assistant",
-        "subtitle": "Give it a topic, get a reviewed research report",
-        "problem": "A single AI answering a research question can skip checking or mix tasks. Splitting the job gives each step one clear responsibility.",
-        "architecture": "Topic\n └─► Search agent (Tavily, up to 5 sources)\n └─► Reading agent (opens a page, extracts clean text)\n └─► Writer chain (introduction, findings, conclusion, sources)\n └─► Critic chain (score, strengths, areas to improve)",
-        "math": "If the model reports a token limit, the app shortens its input and tries again.",
-        "code": "def web_search_agent():\n    return create_agent(model=llm, tools=[web_search])\n\ndef scrape_url_agent():\n    return create_agent(model=llm, tools=[scrape_url])\n\nwriter_chain = writer_prompt | llm | StrOutputParser()\ncritics_chain = critics_prompt | llm | StrOutputParser()",
-        "link": "https://github.com/Precipitation-Rain/Multi-Agent-Research-System"
-      },
       "food": {
-        "title": "Fake Food Photo Detector",
-        "subtitle": "Catches edited photos sent with refund claims",
+        "title": "AI-Based Food Image Verification for Online Delivery Complaint Analysis",
+        "subtitle": "Deep learning model and API that screens photos in refund claims",
         "problem": "Food-delivery refunds can be claimed with an edited photo. The first dataset also had a hidden problem: a classifier that read only file headers, not images, scored 100%. A model trained on it would fail on real claims.",
         "architecture": "Uploaded photo\n └─► Clean and re-encode (same steps as training)\n └─► EfficientNetV2-S, exported to ONNX\n └─► Calibrated probability\n └─► Approve, reject or send to a person\n └─► Heatmap showing where the model looked",
         "math": "Header-only accuracy: 100% before the fix, 50.9% after (a coin toss)\nTest set: 86.5% accuracy, 90.5% precision, 81.5% recall, 0.937 AUC\n69% of cases decided automatically, with 94.5% accuracy on those",
         "code": "def _decide(self, p: float) -> tuple[str, str]:\n    if p >= self.review_high:\n        return \"MANIPULATED\", \"reject_refund\"\n    if p <= self.review_low:\n        return \"AUTHENTIC\", \"approve_refund\"\n    return \"UNCERTAIN\", \"manual_review\"",
-        "link": "https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection"
+        "link": "https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection",
+        "shot": "https://raw.githubusercontent.com/Precipitation-Rain/AI-Generated-Food-Image-Detection/HEAD/docs/app-screenshot.png",
+        "live": "",
+        "liveLabel": ""
+      },
+      "research": {
+        "title": "Multi-Agent Research Assistant with Automated Report Review",
+        "subtitle": "Research Desk: from a topic to a reviewed report",
+        "problem": "A single AI answering a research question can skip checking or mix tasks. Splitting the job gives each step one clear responsibility.",
+        "architecture": "Topic\n └─► Search agent (Tavily, up to 5 sources)\n └─► Reading agent (opens a page, extracts clean text)\n └─► Writer chain (introduction, findings, conclusion, sources)\n └─► Critic chain (score, strengths, areas to improve)",
+        "math": "If the model reports a token limit, the app shortens its input and tries again.",
+        "code": "def web_search_agent():\n    return create_agent(model=llm, tools=[web_search])\n\ndef scrape_url_agent():\n    return create_agent(model=llm, tools=[scrape_url])\n\nwriter_chain = writer_prompt | llm | StrOutputParser()\ncritics_chain = critics_prompt | llm | StrOutputParser()",
+        "link": "https://github.com/Precipitation-Rain/Multi-Agent-Research-System",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
       },
       "pdfrag": {
-        "title": "PDF RAG Assistant",
-        "subtitle": "Ask your PDFs questions and see the source pages",
+        "title": "Document Question Answering with Page-Level Citations",
+        "subtitle": "RAG assistant that answers only from your PDFs",
         "problem": "General chatbots can give confident answers that are not in your document. This one answers only from the uploaded PDFs and shows where each answer came from.",
         "architecture": "PDFs\n └─► Split into chunks\n └─► Embed with MiniLM\n └─► Chroma index, kept in memory\n └─► Retrieve 4 varied passages\n └─► LLM answer with file and page sources",
         "math": "Chunk size 1,000, overlap 200. MMR search picks 4 varied chunks from the 12 closest.",
         "code": "retriever = vectorstore.as_retriever(\n    search_type=\"mmr\",\n    search_kwargs={\"k\": TOP_K, \"fetch_k\": FETCH_K, \"lambda_mult\": 0.5},\n)\ndocs = retriever.invoke(question)",
-        "link": "https://github.com/Precipitation-Rain/PDF-RAG-Assistant"
+        "link": "https://github.com/Precipitation-Rain/PDF-RAG-Assistant",
+        "shot": "https://raw.githubusercontent.com/Precipitation-Rain/PDF-RAG-Assistant/HEAD/docs/app-screenshot.png",
+        "live": "",
+        "liveLabel": ""
+      },
+      "aers": {
+        "title": "Pharmacovigilance Signal Detection on FDA Adverse Event Reports",
+        "subtitle": "AERS: ranks drug side effects that need a closer look",
+        "problem": "The FDA receives huge numbers of side effect reports. The challenge is finding the drug-reaction pairs that deserve attention first.",
+        "architecture": "4 FDA files, Q4 2025 (385,288 reports)\n └─► Keep the main suspect drug, merge, remove duplicates (1.33M report-reaction rows)\n └─► openFDA label check for 4,697 drugs\n └─► Score and rank 388,373 pairs\n └─► Review dashboard with saved decisions",
+        "math": "final_score = 0.40 × novelty + 0.35 × severity + 0.25 × report volume\nNovelty: 10 if not on the label, 5 if no label found, 1 if already listed\nReporting ratio (PRR) calculated for 45,492 pairs with enough reports",
+        "code": "pairs = df.groupby(['drugname', 'reaction']).agg(\n    complaint_count    = ('primaryid', 'count'),\n    max_severity_score = ('severity_score', 'max'),\n    avg_severity_score = ('severity_score', 'mean')\n).reset_index()",
+        "link": "https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
       },
       "college": {
-        "title": "College Assistant: RAG with Routing",
-        "subtitle": "Sends each question to the right college document",
+        "title": "Agentic RAG Assistant for College Policy and Fee Queries",
+        "subtitle": "Routes each question to the right document with LangGraph",
         "problem": "Students ask about rules, fees and everyday things in one chat. Searching every document for every question gives noisy answers.",
         "architecture": "Question\n └─► Classifier (academic / fee / general)\n └─► Matching retriever (handbook PDF or fee PDF)\n └─► Response node (answer for the student's programme)",
         "math": "Chunk size 800, overlap 200, top 4 chunks retrieved per question",
         "code": "splitter = RecursiveCharacterTextSplitter(chunk_size = 800 , chunk_overlap = 200)\nchunks = splitter.split_documents(documents=document)\nvectore_store = FAISS.from_documents(chunks , embedding=embedding_model)\nreturn vectore_store.as_retriever(search_kwargs = {'k' : 4})",
-        "link": "https://github.com/Precipitation-Rain/Agentic-AI"
-      },
-      "aers": {
-        "title": "Adverse Event Ranking System (AERS)",
-        "subtitle": "Drug safety signal scoring with analyst review workflow",
-        "problem": "The FDA receives huge numbers of side effect reports. The challenge is finding the drug-reaction pairs that deserve attention first.",
-        "architecture": "4 FDA files (3.8M rows)\n └─► Merge and deduplicate (1.33M reports)\n └─► openFDA label check (is the reaction already known?)\n └─► Score and rank 388K pairs\n └─► Review dashboard with decisions saved to MySQL",
-        "math": "final_score = 0.40 × novelty + 0.35 × severity + 0.25 × report volume",
-        "code": "pairs = df.groupby(['drugname', 'reaction']).agg(\n    complaint_count    = ('primaryid', 'count'),\n    max_severity_score = ('severity_score', 'max'),\n    avg_severity_score = ('severity_score', 'mean')\n).reset_index()",
-        "link": "https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System"
+        "link": "https://github.com/Precipitation-Rain/Agentic-AI",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
       },
       "mental": {
-        "title": "Mental Health Score Predictor",
-        "subtitle": "Predicts a student's score from daily habits",
+        "title": "Student Mental Health Score Prediction API",
+        "subtitle": "Regression model served through FastAPI",
         "problem": "Can everyday habits such as sleep, screen time and stress predict a student's mental health score?",
         "architecture": "5,000 student records\n └─► Cleaning and feature grouping\n └─► Preprocessing + model in one scikit-learn pipeline\n └─► FastAPI /predict endpoint with input validation",
         "math": "Test R²: linear regression 0.74, random forest 0.88",
         "code": "rf_pipeline = Pipeline(steps=[\n     ('preprocessor' , preprocessor),\n     ('regression' , RandomForestRegressor())\n])\nrf_pipeline.fit(X_train , y_train)",
-        "link": "https://github.com/Precipitation-Rain/Metal-Health-Predictor"
-      },
-      "workflows": {
-        "title": "LangGraph Agent Workflows",
-        "subtitle": "Four core patterns for building AI agents",
-        "problem": "Real AI agents need more than one prompt. They need steps that run in order, side by side, by condition, or in a loop.",
-        "architecture": "Sequential: editor → scriptwriter → translator\nParallel: toxicity + copyright + cultural checks\nConditional: classify, then route\nIterative: write → review → rewrite",
-        "math": "Parallel branches write to the same state, so a reducer merges their results safely.",
-        "code": "def merge_safety_score(existing : dict , newupdate : dict) -> dict:\n    if existing is None:\n        return newupdate\n    return {**existing , **newupdate}",
-        "link": "https://github.com/Precipitation-Rain/Agentic-AI"
+        "link": "https://github.com/Precipitation-Rain/Metal-Health-Predictor",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
       },
       "accidents": {
-        "title": "US Road Accidents: EDA + Dashboard",
-        "subtitle": "Finding patterns in 7.7 million accident records",
+        "title": "US Road Accident Analysis: 7.7M Records, 2016 to 2023",
+        "subtitle": "Data cleaning, exploratory analysis and a six-page dashboard",
         "problem": "With 7.7 million rows and 46 columns, patterns are impossible to spot by eye.",
         "architecture": "7.7M accident records\n └─► Column-by-column quality check\n └─► Fill missing values and fix data types\n └─► Analysis by place, time, weather and severity\n └─► Six-page Streamlit dashboard on DuckDB",
         "math": "California: 1,741,433 of 7,728,394 accidents = 22.5%\nTop 10 states: 5,244,843 = 67.9%\nSeverity 4: 3.5% of night accidents, 2.3% of daytime ones",
         "code": "df2['End_Lat'] = df2['End_Lat'].fillna(df2['Start_Lat'])\ndf2['State'] = df2['State'].map(us_states)\ndf3['Month_Number'] = df3['Start_Time'].dt.month\ndf3['Season'] = df3['Month_Number'].map(season)",
-        "link": "https://github.com/Precipitation-Rain/US-Accidents-Case-Study"
+        "link": "https://github.com/Precipitation-Rain/US-Accidents-Case-Study",
+        "shot": "https://raw.githubusercontent.com/Precipitation-Rain/US-Accidents-Case-Study/HEAD/images/dashboard-overview.png",
+        "live": "",
+        "liveLabel": ""
       },
       "nyc": {
-        "title": "NYC 311 Service Requests",
-        "subtitle": "Cleaning a dataset too big for ordinary tools",
+        "title": "NYC 311 Service Requests: 21.7M-Row Data Quality Pipeline",
+        "subtitle": "SQL cleaning at a size Pandas struggles with",
         "problem": "21.7 million complaints entered by many agencies over several years: missing values, mixed casing, placeholder text and impossible dates.",
         "architecture": "Raw CSV\n └─► Parquet for fast querying\n └─► Assess all 41 columns\n └─► Find, fix and verify each issue in DuckDB\n └─► Clean dataset ready for analysis",
-        "math": "Checked for completeness, validity, accuracy and consistency",
+        "math": "Missing values filled with medians or common values, and flagged as estimated\nColumns more than 99% empty were removed instead of guessed",
         "code": "",
-        "link": "https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study"
-      },
-      "maa": {
-        "title": "Maasuraksha: Maternal Health Risk",
-        "subtitle": "Sorts pregnancy risk into low, mid or high",
-        "problem": "In places with few specialists, simple readings could help health workers notice a higher-risk pregnancy sooner.",
-        "architecture": "6 readings (age, blood pressure, blood sugar, temperature, heart rate)\n └─► Preprocessing\n └─► XGBoost classifier\n └─► Low, mid or high risk",
-        "math": "Test accuracy on 203 records: XGBoost 87.2%, Extra Trees 86.2%",
-        "code": "xgb_model = XGBClassifier(\n    n_estimators=1200,\n    learning_rate=0.03,\n    max_depth=7,\n    subsample=0.8,\n    colsample_bytree=0.8,\n    gamma=0.2,\n    random_state=42\n)",
-        "link": "https://github.com/Precipitation-Rain/Maasuraksha1.0"
-      },
-      "privacy": {
-        "title": "PrivacyLens: Website Privacy Scores",
-        "subtitle": "Shows how much a website tracks you",
-        "problem": "Most people cannot tell how much a website tracks them, or what that means.",
-        "architecture": "WhoTracks.me data (10,000 sites)\n └─► Weighted tracking signals\n └─► 0 to 100 score and risk tier\n └─► Dashboard with an AI chatbot",
-        "math": "score = weighted sum of tracking signals ÷ total weight × 100",
-        "code": "",
-        "link": "https://github.com/Precipitation-Rain/Privacy-Data-Exposer"
+        "link": "https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
       },
       "finsight": {
-        "title": "FinSight: Banking Analytics Platform",
-        "subtitle": "Customer segmentation and an 8-page Power BI dashboard",
+        "title": "Banking Customer Segmentation and Transaction Analytics",
+        "subtitle": "FinSight: RFM analysis and an 8-page Power BI dashboard",
         "problem": "Banks see totals every day, but totals do not show which customers matter most or where payments fail.",
         "architecture": "50,069 transactions + 5,000 customers\n └─► Clean and keep successful payments\n └─► RFM scoring in Pandas\n └─► 8-page Power BI dashboard with drill-through",
         "math": "RFM score 3 to 12: Champion 10+, Loyal 8-9, Potential Loyalist 6-7, At Risk 4-5, Dormant 3",
         "code": "rfm['R'] = pd.qcut(rfm['recency'],  q=4, labels=[4, 3, 2, 1]).astype(int)\nrfm['F'] = pd.qcut(rfm['frequency'].rank(method='first'), q=4, labels=[1, 2, 3, 4]).astype(int)\nrfm['M'] = pd.qcut(rfm['monetary'].rank(method='first'),  q=4, labels=[1, 2, 3, 4]).astype(int)",
-        "link": "https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard"
+        "link": "https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard",
+        "shot": "",
+        "live": "https://youtu.be/THqSBeTIzoU",
+        "liveLabel": "Watch Demo"
+      },
+      "privacy": {
+        "title": "Website Tracking Risk Scoring with an LLM Assistant",
+        "subtitle": "PrivacyLens: how much does a website track you?",
+        "problem": "Most people cannot tell how much a website tracks them, or what that means.",
+        "architecture": "WhoTracks.me data (10,000 sites)\n └─► Weighted tracking signals\n └─► 0 to 100 score and risk tier\n └─► Dashboard with an AI chatbot",
+        "math": "score = weighted sum of tracking signals ÷ total weight × 100",
+        "code": "",
+        "link": "https://github.com/Precipitation-Rain/Privacy-Data-Exposer",
+        "shot": "",
+        "live": "https://privacylens.streamlit.app/",
+        "liveLabel": "Live App"
+      },
+      "workflows": {
+        "title": "LangGraph Workflow Patterns for LLM Agents",
+        "subtitle": "Sequential, parallel, conditional and iterative graphs",
+        "problem": "Real AI agents need more than one prompt. They need steps that run in order, side by side, by condition, or in a loop.",
+        "architecture": "Sequential: editor → scriptwriter → translator\nParallel: toxicity + copyright + cultural checks\nConditional: classify, then route\nIterative: write → review → rewrite",
+        "math": "Parallel branches write to the same state, so a reducer merges their results safely.",
+        "code": "def merge_safety_score(existing : dict , newupdate : dict) -> dict:\n    if existing is None:\n        return newupdate\n    return {**existing , **newupdate}",
+        "link": "https://github.com/Precipitation-Rain/Agentic-AI",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
+      },
+      "maa": {
+        "title": "Maternal Health Risk Classification",
+        "subtitle": "Maasuraksha: low, mid or high risk from basic readings",
+        "problem": "In places with few specialists, simple readings could help health workers notice a higher-risk pregnancy sooner.",
+        "architecture": "6 readings + 4 engineered features (such as mean blood pressure)\n └─► 80/20 split, balanced by class\n └─► Extra Trees and XGBoost compared\n └─► Low, mid or high risk",
+        "math": "Test accuracy on 203 records: XGBoost 87.2%, Extra Trees 86.2%\nThe dataset repeats many records, so some test rows also appear in training. Accuracy on new patients would likely be lower.",
+        "code": "xgb_model = XGBClassifier(\n    n_estimators=1200,\n    learning_rate=0.03,\n    max_depth=7,\n    subsample=0.8,\n    colsample_bytree=0.8,\n    gamma=0.2,\n    random_state=42\n)",
+        "link": "https://github.com/Precipitation-Rain/Maasuraksha1.0",
+        "shot": "",
+        "live": "https://maasuraksha1771-7701.streamlit.app/",
+        "liveLabel": "Live App"
+      },
+      "chatbot": {
+        "title": "Multi-Turn Conversational Assistant",
+        "subtitle": "LLM chatbot that keeps the full conversation in memory",
+        "problem": "Streamlit reruns the whole script on every message, so a simple chatbot forgets everything. This one keeps the conversation in session memory.",
+        "architecture": "User message\n └─► Added to the saved conversation\n └─► Sent to the LLM with the system prompt\n └─► Reply shown and saved for the next turn",
+        "math": "Every request carries the system prompt and the full chat so far.",
+        "code": "",
+        "link": "https://github.com/Precipitation-Rain/General-Chatbot",
+        "shot": "",
+        "live": "https://generalchatbot1771.streamlit.app/",
+        "liveLabel": "Live App"
       },
       "ev": {
-        "title": "Electric Vehicle Dashboard",
-        "subtitle": "How fast EVs are growing and who leads",
+        "title": "Electric Vehicle Adoption Dashboard",
+        "subtitle": "Tableau dashboard with every KPI cross-checked in Pandas",
         "problem": "Which makes lead the EV market, how fast is it growing, and how do battery electric and plug-in hybrid cars compare?",
         "architecture": "150,482 vehicle registrations\n └─► Tableau dashboard (KPIs, trend, map, top makes, models)\n └─► Every KPI checked again in Pandas",
         "math": "Battery electric: 116,750 of 150,422 = 77.6%\nTesla: 68,943 of 150,422 = 46%\n46% of vehicles have no researched range, so the average range reads low",
         "code": "",
-        "link": "https://github.com/Precipitation-Rain/Electric-Vehicle-Dashboard"
+        "link": "https://github.com/Precipitation-Rain/Electric-Vehicle-Dashboard",
+        "shot": "https://raw.githubusercontent.com/Precipitation-Rain/Electric-Vehicle-Dashboard/HEAD/images/vehicles-by-model-year.png",
+        "live": "",
+        "liveLabel": ""
       },
       "metaad": {
-        "title": "Meta Ad Performance Dashboard",
+        "title": "Meta Ads Funnel Performance Dashboard",
         "subtitle": "Where the ad funnel loses buyers",
         "problem": "High click rates look like success, but they can hide the fact that very few people buy.",
         "architecture": "4 CSV files (events, ads, campaigns, users)\n └─► Load into MySQL with SQLAlchemy\n └─► Star schema model\n └─► Power BI dashboard",
         "math": "Click-through: 40,079 ÷ 339,812 = 11.79%\nClick to purchase: 2,031 ÷ 40,079 = 5.07%\nImpression to purchase: 0.60%",
         "code": "temp_df = pd.merge(event, ad, on=\"ad_id\")",
-        "link": "https://github.com/Precipitation-Rain/Meta-Ad-Performance-Dashboard"
+        "link": "https://github.com/Precipitation-Rain/Meta-Ad-Performance-Dashboard",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
+      },
+      "pipeline": {
+        "title": "Point-in-Time Feature Pipeline for Churn Modelling",
+        "subtitle": "72-hour challenge, built with AI assistance",
+        "problem": "A churn model looks brilliant in testing if it accidentally sees the future, then fails in real use. The pipeline has to rebuild what was known on each past date, and nothing more. The code and tests were written with Claude Code; I planned the work, questioned the design and tested every run.",
+        "architecture": "Transaction and customer files\n └─► Read line by line, check the schema\n └─► Validate: good rows stored, bad rows set aside with a reason\n └─► Build features as of each date\n └─► Build labels in a separate table\n └─► Reconcile row counts, then export",
+        "math": "A transaction counts only if it happened AND arrived before the date.\nLabel = 1 if the customer buys nothing in the next 30 days.\n100K-row run: all 12 reconciliation checks passed.",
+        "code": "SELECT e.customer_id, e.as_of_date, t.txn_ts, t.amount, t.txn_type, t.merchant_category\nFROM eligible e\nJOIN stg_transactions t\n  ON  t.customer_id = e.customer_id\n  AND t.txn_ts      < e.as_of_ts\n  AND t.ingested_at < e.as_of_ts",
+        "link": "https://github.com/Precipitation-Rain/Yottaflex-72-Hrs-Challenge",
+        "shot": "",
+        "live": "",
+        "liveLabel": ""
       }
     };
 
@@ -2557,25 +2892,27 @@
 
     function filterProjects() {
       const query = searchInput.value.toLowerCase().trim();
+      const showAll = expanded || activeFilter !== 'all' || query !== '';
       let count = 0;
 
-      projectCards.forEach(card => {
+      projectCards.forEach((card, i) => {
         const domain = card.getAttribute('data-domain');
-        const searchText = card.getAttribute('data-search') + ' ' + card.innerText.toLowerCase();
-
+        const searchText = card.getAttribute('data-search') + ' ' + card.textContent.toLowerCase();
         const matchesFilter = (activeFilter === 'all' || domain.split(' ').includes(activeFilter));
         const matchesQuery = query === '' || searchText.includes(query);
-
-        if (matchesFilter && matchesQuery) {
-          card.style.display = 'flex';
-          count++;
-        } else {
-          card.style.display = 'none';
-        }
+        const visible = matchesFilter && matchesQuery && (showAll || i < 8);
+        card.style.display = visible ? 'flex' : 'none';
+        if (visible) count++;
       });
 
       visibleCount.innerText = count;
+      showMore.style.display = showAll ? 'none' : '';
     }
+
+    const showMore = document.getElementById('showMore');
+    let expanded = false;
+    showMore.addEventListener('click', () => { expanded = true; filterProjects(); });
+    filterProjects();
 
     filterPills.forEach(pill => {
       pill.addEventListener('click', () => {
@@ -2624,19 +2961,19 @@
 
       if (finalScore >= 7.0) {
         statusEl.innerText = "HIGH RISK — NEEDS ATTENTION";
-        statusEl.style.color = "#fb7185";
+        statusEl.style.color = "var(--c-rose)";
         recEl.innerText = "🚨 Escalate to Medical Officer";
-        recEl.style.color = "#fb7185";
+        recEl.style.color = "var(--c-rose)";
       } else if (finalScore >= 4.5) {
         statusEl.innerText = "MODERATE — WORTH MONITORING";
-        statusEl.style.color = "#fbbf24";
+        statusEl.style.color = "var(--c-amber)";
         recEl.innerText = "✔ Confirm and keep monitoring";
-        recEl.style.color = "#fbbf24";
+        recEl.style.color = "var(--c-amber)";
       } else {
         statusEl.innerText = "LOW RISK — NO ACTION NEEDED";
-        statusEl.style.color = "#34d399";
+        statusEl.style.color = "var(--c-emerald)";
         recEl.innerText = "✖ Dismiss — not a concern";
-        recEl.style.color = "#34d399";
+        recEl.style.color = "var(--c-emerald)";
       }
     }
 
@@ -2645,9 +2982,9 @@
        ========================================================================== */
     function decidePhoto() {
       const p = parseFloat(document.getElementById('sliderFood').value);
-      let out = ['UNCERTAIN', 'Sent to a person to review', '#fbbf24'];
-      if (p >= 0.95) out = ['MANIPULATED', 'Refund rejected', '#fb7185'];
-      else if (p <= 0.20) out = ['AUTHENTIC', 'Refund approved', '#34d399'];
+      let out = ['UNCERTAIN', 'Sent to a person to review', 'var(--c-amber)'];
+      if (p >= 0.95) out = ['MANIPULATED', 'Refund rejected', 'var(--c-rose)'];
+      else if (p <= 0.20) out = ['AUTHENTIC', 'Refund approved', 'var(--c-emerald)'];
       document.getElementById('valFood').innerText = p.toFixed(2);
       document.getElementById('foodScore').innerText = p.toFixed(2);
       document.getElementById('foodVerdict').innerText = out[0];
@@ -2733,7 +3070,7 @@
         const on = n[0] === 'all' || n[0] === route;
         return `<div class="pipeline-node" style="opacity: ${on ? 1 : 0.35};">
           <div class="node-info">
-            <div class="node-icon" style="background: rgba(59, 130, 246, 0.15); color: #60a5fa;"><i class="fas ${n[1]}"></i></div>
+            <div class="node-icon" style="background: rgba(59, 130, 246, 0.15); color: var(--c-blue);"><i class="fas ${n[1]}"></i></div>
             <div><div class="node-title">${n[2]}</div><div class="node-desc">${n[3]}</div></div>
           </div>
           <div class="node-val">${on ? n[4] : 'Skipped'}</div>
@@ -2776,30 +3113,32 @@
         <div style="margin-bottom: 1.25rem;">
           <span class="badge badge-teal">${data.subtitle}</span>
         </div>
+        ${data.shot ? `<img class="modal-shot" src="${data.shot}" alt="Screenshot: ${data.title}" loading="lazy">` : ''}
 
         <div style="margin-bottom: 1.5rem;">
-          <h4 style="font-family: var(--font-heading); color: #6db8d8; margin-bottom: 0.4rem;">1. Problem & Objective</h4>
+          <h4 style="font-family: var(--font-heading); color: var(--c-sky); margin-bottom: 0.4rem;">The problem</h4>
           <p style="color: var(--text-muted); font-size: 0.92rem; line-height: 1.6;">${data.problem}</p>
         </div>
 
         <div style="margin-bottom: 1.5rem;">
-          <h4 style="font-family: var(--font-heading); color: #6db8d8; margin-bottom: 0.4rem;">2. Architecture & Data Flow</h4>
-          <div class="code-block" style="color: #6db8d8;">${data.architecture}</div>
+          <h4 style="font-family: var(--font-heading); color: var(--c-sky); margin-bottom: 0.4rem;">How it flows</h4>
+          <div class="code-block" style="color: var(--c-sky);">${data.architecture}</div>
         </div>
 
         <div style="margin-bottom: 1.5rem;">
-          <h4 style="font-family: var(--font-heading); color: #6db8d8; margin-bottom: 0.4rem;">3. Key Logic & Formulas</h4>
-          <div class="code-block" style="color: #fbbf24;">${data.math}</div>
+          <h4 style="font-family: var(--font-heading); color: var(--c-sky); margin-bottom: 0.4rem;">Key logic and results</h4>
+          <div class="code-block" style="color: var(--c-amber);">${data.math}</div>
         </div>
 
         <div style="margin-bottom: 1.5rem;">
-          <h4 style="font-family: var(--font-heading); color: #6db8d8; margin-bottom: 0.4rem;">4. Code Implementation</h4>
+          <h4 style="font-family: var(--font-heading); color: var(--c-sky); margin-bottom: 0.4rem;">A piece of the code</h4>
           <pre class="code-block"><code>${escapeHtml(data.code || 'See the full code in the repository below.')}</code></pre>
         </div>
 
         <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+          ${data.live ? `<a href="${data.live}" target="_blank" rel="noopener" class="btn btn-live" style="flex: 1;">${data.liveLabel}</a>` : ''}
           <a href="${data.link}" target="_blank" class="btn btn-primary" style="flex: 1;">
-            <i class="fab fa-github"></i> View Full Repository on GitHub
+            <i class="fab fa-github"></i> View on GitHub
           </a>
         </div>
       `;
@@ -2909,6 +3248,224 @@
       }
 
       window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+
+    /* ==========================================================================
+       V2: THEME, TYPING, LANGUAGES AND MOTION
+       ========================================================================== */
+    (function() {
+      const root = document.documentElement;
+      const $ = id => document.getElementById(id);
+      const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Theme
+      const themeBtn = $('themeToggle');
+      let onTheme = () => {};
+      function setTheme(t) {
+        root.setAttribute('data-theme', t);
+        try { localStorage.setItem('theme', t); } catch (e) {}
+        themeBtn.innerHTML = `<i class="fas ${t === 'dark' ? 'fa-sun' : 'fa-moon'}"></i>`;
+        onTheme();
+        themeBtn.setAttribute('aria-label', t === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+      }
+      setTheme(root.getAttribute('data-theme') || 'dark');
+      themeBtn.addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        if (calm || !document.startViewTransition) return setTheme(next);
+        const b = themeBtn.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
+        const r = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
+        document.startViewTransition(() => setTheme(next)).ready.then(() => {
+          root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
+            { duration: 550, easing: 'ease-out', pseudoElement: '::view-transition-new(root)' });
+        }).catch(() => {});
+      });
+
+      // Mobile menu
+      const menu = $('menuToggle'), links = $('navLinks');
+      const setMenu = open => {
+        links.classList[open ? 'add' : 'remove']('open');
+        menu.setAttribute('aria-expanded', String(open));
+        menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      };
+      menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+      links.addEventListener('click', () => setMenu(false));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); setMenu(false); } });
+
+      // Languages
+      const CODE = {"py": {"file": "rag/pipeline.py", "link": "https://github.com/Precipitation-Rain/PDF-RAG-Assistant", "code": "def answer_question(question, vectorstore, llm):\n    retriever = vectorstore.as_retriever(\n        search_type=\"mmr\",\n        search_kwargs={\"k\": TOP_K, \"fetch_k\": FETCH_K, \"lambda_mult\": 0.5},\n    )\n    docs = retriever.invoke(question)\n    context = \"\\n\\n\".join(\n        f\"[{d.metadata.get('source', '?')} p.{d.metadata.get('page', '?')}]\\n{d.page_content}\"\n        for d in docs\n    )\n    response = llm.invoke(PROMPT.invoke({\"context\": context, \"question\": question}))\n    return response.content, docs"}, "sql": {"file": "src/features.py (SQL)", "link": "https://github.com/Precipitation-Rain/Yottaflex-72-Hrs-Challenge", "code": "SELECT e.customer_id, e.as_of_date, t.txn_ts,\n       t.amount, t.txn_type, t.merchant_category\nFROM eligible e\nJOIN stg_transactions t\n  ON  t.customer_id = e.customer_id\n  AND t.txn_ts      < e.as_of_ts\n  AND t.ingested_at < e.as_of_ts"}, "cpp": {"file": "04 - Hashing/characterHasing.cpp", "link": "https://github.com/Precipitation-Rain/Striver-DSA-Sheet", "code": "#include<bits/stdc++.h>\nusing namespace std;\n\nint main(){\n    string s = \"rajvardhan\";\n    map<char , int> mpp;\n\n    for(int i = 0 ; i < s.size() ;i++){\n        mpp[s[i]]++;\n    }\n\n    for(auto it : mpp){\n        cout << it.first << \" -> \" << it.second << endl;\n    }\n}"}};
+      const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const rule = /(\/\/.*|"(?:[^"])*"|'[^']*')|\b(def|return|for|in|if|else|function|const|int|auto|string|map|using|namespace|SELECT|FROM|JOIN|ON|AND|LEFT|WHERE)\b|\b(\d+(?:\.\d+)?)\b/g;
+      function paint(line) {
+        let out = '', last = 0;
+        line.replace(rule, (m, str, key, num, at) => {
+          out += esc(line.slice(last, at)) + `<span class="${str ? 't' : key ? 'k' : 'n'}">${esc(m)}</span>`;
+          last = at + m.length;
+          return m;
+        });
+        return out + esc(line.slice(last));
+      }
+      const langBtns = document.querySelectorAll('.lang-btn');
+      function showLang(id) {
+        const c = CODE[id];
+        langBtns.forEach(b => b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === id)));
+        $('codeFile').textContent = c.file;
+        $('codeLink').setAttribute('href', c.link);
+        $('codeBody').innerHTML = c.code.split('\n').map((l, i) => `<span class="ln" style="--i:${i}">${paint(l) || ' '}</span>`).join('');
+      }
+      langBtns.forEach(b => b.addEventListener('click', () => showLang(b.getAttribute('data-lang'))));
+      showLang('py');
+
+      // Hero: the same 190 dots, rearranged by role. Moves only when the visitor acts.
+      const ROLES = {
+        ds: { name: 'Data Scientist', text: 'I train models, test them on data they have never seen, and report where they fail.',
+          title: 'Food image verification, tested on 9,498 unseen photos', sub: '1 dot = 50 photos. Pick a group, or touch the dots.',
+          seg: [
+            { n: 77, c: '--c-emerald', name: 'Edited, caught', say: '3,870 edited photos were caught. That is 81.5% of all the edited photos in the test.' },
+            { n: 87, c: '--c-sky', name: 'Genuine, approved', say: '4,343 genuine photos were correctly recognised as genuine.' },
+            { n: 18, c: '--c-rose', name: 'Edited, missed', say: '879 edited photos slipped through. This is the weakness I would work on next.' },
+            { n: 8, c: '--c-amber', name: 'Genuine, flagged', say: '406 genuine photos were wrongly flagged. That is why uncertain cases go to a person, not straight to a rejection.' }
+          ] },
+        ai: { name: 'AI Engineer', text: 'I build agents and RAG assistants that search, read, write and show their sources.',
+          title: 'Research assistant: from a topic to a reviewed report', sub: 'Click through the steps to move the work along.',
+          seg: [
+            { name: 'Topic', say: 'You type a topic. Everything after this is automatic.' },
+            { name: 'Search', say: 'An agent searches the web with Tavily and returns up to 5 sources.' },
+            { name: 'Read', say: 'A second agent opens the most relevant page, strips menus and scripts, and keeps the first 3,000 characters.' },
+            { name: 'Write', say: 'A writer turns the research into a report with key findings, a conclusion and its sources.' },
+            { name: 'Review', say: 'A critic scores the report out of 10 and lists strengths and areas to improve.' }
+          ] },
+        da: { name: 'Data Analyst', text: 'I clean millions of messy rows and turn them into answers people can act on.',
+          title: '7,728,394 US road accidents, by state', sub: '1 dot = about 50,000 accidents. Pick a state, or touch the dots.',
+          seg: [
+            { n: 35, name: 'California', say: 'California: 1,741,433 accidents, 22.5% of the national total.' },
+            { n: 18, name: 'Florida', say: 'Florida: 880,192 accidents, 11.4% of the total.' },
+            { n: 12, name: 'Texas', say: 'Texas: 582,837 accidents, 7.5% of the total.' },
+            { n: 8, name: 'S. Carolina', say: 'South Carolina: 382,557 accidents, 5.0% of the total.' },
+            { n: 7, name: 'New York', say: 'New York: 347,960 accidents, 4.5% of the total.' },
+            { n: 76, name: '44 others', say: 'The other 44 states share 3,793,415 accidents, 49.1% of the total.' }
+          ] }
+      };
+      const cv = $('viz'), cx = cv.getContext('2d'), N = 190;
+      const roleBtns = document.querySelectorAll('.role-word');
+      const dots = Array.from({ length: N }, () => ({ x: 0, y: 0, vx: 0, vy: 0, tx: 0, ty: 0, g: 0, a: 1 }));
+      let role = 'ds', pick = 0, W = 0, HT = 320, R = 4.5, labels = [], mouse = null, running = false, fresh = true;
+
+      function place() {
+        const seg = ROLES[role].seg;
+        let k = 0;
+        labels = [];
+        const put = (x, y, g) => { const d = dots[k++]; d.tx = x; d.ty = y; d.g = g; d.a = 1; };
+        if (role === 'ds') {
+          const cols = 11, step = Math.min(17, (W / 2 - 14) / cols);
+          R = step * 0.33;
+          seg.forEach((s, g) => {
+            const x0 = (g % 2) * (W / 2 + 4), y0 = g < 2 ? 0 : 172;
+            labels.push({ t: s.name, x: x0, y: y0 + 14, g: g });
+            for (let i = 0; i < s.n; i++) put(x0 + R + 1 + (i % cols) * step, y0 + 32 + Math.floor(i / cols) * step, g);
+          });
+        } else if (role === 'da') {
+          const left = 88, rows = 3, step = Math.min(13, (W - left - 4) / 26);
+          R = step * 0.35;
+          seg.forEach((s, g) => {
+            const y0 = 14 + g * 52;
+            labels.push({ t: s.name, x: 0, y: y0 + step + 4, g: g });
+            for (let i = 0; i < s.n; i++) put(left + R + Math.floor(i / rows) * step, y0 + (i % rows) * step, g);
+          });
+        } else {
+          const c = W < 380 ? 3.5 : 4.5;
+          R = c * 0.75;
+          seg.forEach((s, g) => {
+            const x0 = W * (0.12 + g * 0.19), y0 = g % 2 ? 222 : 84, n = g === pick ? 70 : 30;
+            labels.push({ t: s.name, x: x0, y: y0 + (g === pick ? 1 : 0.68) * c * 8.5 + 22, g: g, mid: true, cx: x0, cy: y0 });
+            for (let i = 0; i < n; i++) { const r = c * Math.sqrt(i + 0.5), t = i * 2.39996; put(x0 + r * Math.cos(t), y0 + r * Math.sin(t), g); }
+          });
+        }
+        for (; k < N; k++) { const d = dots[k]; d.tx = W - 6; d.ty = HT - 6; d.g = -1; d.a = 0; }
+      }
+
+      function paintDots() {
+        const css = getComputedStyle(root), col = v => css.getPropertyValue(v).trim();
+        cx.clearRect(0, 0, W, HT);
+        if (role === 'ai') {
+          cx.strokeStyle = col('--text-dim'); cx.lineWidth = 1.5; cx.globalAlpha = 0.6; cx.beginPath();
+          labels.forEach((l, i) => i ? cx.lineTo(l.cx, l.cy) : cx.moveTo(l.cx, l.cy));
+          cx.stroke();
+        }
+        dots.forEach(d => {
+          if (!d.a) return;
+          const s = ROLES[role].seg[d.g];
+          cx.globalAlpha = d.g === pick ? 1 : role === 'ds' ? 0.5 : 0.75;
+          cx.fillStyle = col(s.c || (d.g === pick ? '--c-sky' : '--text-dim'));
+          cx.beginPath(); cx.arc(d.x, d.y, R, 0, 6.2832); cx.fill();
+        });
+        cx.globalAlpha = 1;
+        labels.forEach(l => {
+          cx.fillStyle = col(l.g === pick ? '--text-main' : '--text-muted');
+          cx.font = (l.g === pick ? '700' : '500') + ' 14px Figtree, sans-serif';
+          cx.textAlign = l.mid ? 'center' : 'left';
+          cx.fillText(l.t, l.x, l.y);
+        });
+      }
+
+      function frame() {
+        let energy = 0;
+        dots.forEach(d => {
+          if (mouse) {
+            const dx = d.x - mouse.x, dy = d.y - mouse.y, q = Math.hypot(dx, dy) || 1;
+            if (q < 46) { const f = (46 - q) * 0.07; d.vx += dx / q * f; d.vy += dy / q * f; }
+          }
+          d.vx = (d.vx + (d.tx - d.x) * 0.055) * 0.8;
+          d.vy = (d.vy + (d.ty - d.y) * 0.055) * 0.8;
+          d.x += d.vx; d.y += d.vy;
+          energy += Math.abs(d.vx) + Math.abs(d.vy);
+        });
+        paintDots();
+        if (energy > 1.5) requestAnimationFrame(frame);
+        else running = false;
+      }
+      function go() {
+        if (calm || fresh) { fresh = false; dots.forEach(d => { d.x = d.tx; d.y = d.ty; d.vx = d.vy = 0; }); paintDots(); return; }
+        if (!running) { running = true; requestAnimationFrame(frame); }
+      }
+      function size() {
+        const w = cv.clientWidth || 420, r = window.devicePixelRatio || 1;
+        if (w === W) return;
+        W = w; cv.width = W * r; cv.height = HT * r; cx.setTransform(r, 0, 0, r, 0, 0);
+        fresh = true; place(); go();
+      }
+      function choose(g) {
+        pick = g;
+        $('vizRead').textContent = ROLES[role].seg[g].say;
+        Array.from($('vizChips').children).forEach((b, i) => b.setAttribute('aria-pressed', String(i === g)));
+        place(); go();
+      }
+      function setRole(id) {
+        role = id;
+        const r = ROLES[id];
+        roleBtns.forEach(b => b.setAttribute('aria-pressed', String(b.getAttribute('data-role') === id)));
+        $('roleText').textContent = r.text;
+        $('roleCta').textContent = `See my ${r.name} projects`;
+        $('vizTitle').textContent = r.title;
+        $('vizSub').textContent = r.sub;
+        $('vizChips').innerHTML = r.seg.map((s, i) => `<button type="button" class="viz-chip" data-seg="${i}">${s.name}</button>`).join('');
+        choose(0);
+      }
+      roleBtns.forEach(b => b.addEventListener('click', () => setRole(b.getAttribute('data-role'))));
+      $('vizChips').addEventListener('click', e => { const b = e.target.closest('.viz-chip'); if (b) choose(+b.getAttribute('data-seg')); });
+      $('roleCta').addEventListener('click', () => document.querySelector(`[data-filter=${role}]`).click());
+      const at = e => { const b = cv.getBoundingClientRect(); return { x: e.clientX - b.left, y: e.clientY - b.top }; };
+      cv.addEventListener('pointermove', e => { if (calm) return; mouse = at(e); go(); });
+      cv.addEventListener('pointerleave', () => { mouse = null; if (!calm) go(); });
+      cv.addEventListener('click', e => {
+        const m = at(e);
+        const near = dots.filter(d => d.a).sort((a, b) => Math.hypot(a.tx - m.x, a.ty - m.y) - Math.hypot(b.tx - m.x, b.ty - m.y))[0];
+        if (near) choose(near.g);
+      });
+      onTheme = paintDots;
+      window.addEventListener('resize', size);
+      size();
+      setRole('ds');
+      if (document.fonts) document.fonts.ready.then(paintDots);
     })();
   </script>
 </body>
