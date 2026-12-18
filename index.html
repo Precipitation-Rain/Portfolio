@@ -3,288 +3,377 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rajvardhan Shewale | Data Scientist and AI Engineer</title>
-<meta name="description" content="Portfolio of Rajvardhan Shewale: multi-agent systems, RAG, machine learning and large-scale data analysis in Python.">
+<title>Rajvardhan Shewale | AI Engineer and Data Scientist</title>
+<meta name="description" content="Rajvardhan Shewale builds AI agents, RAG systems and machine learning models, and analyses datasets of up to 21.7 million rows.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f5f8;--surface:#fff;--ink:#15202f;--muted:#536077;--line:#d3dae4;--accent:#1d4ed8;--on-accent:#fff;--live:#b4430a;--live-bg:#fdeee4;--code:#111a27;--code-ink:#dbe4f0;
---sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",Consolas,monospace}
-:root[data-theme="dark"]{--bg:#0f151e;--surface:#17202c;--ink:#e7ecf3;--muted:#a0adbf;--line:#2b3747;--accent:#86aaff;--on-accent:#0f151e;--live:#ffb066;--live-bg:#35261a;--code:#0a0f16;--code-ink:#dbe4f0}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding-block:14px}
-.name{font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto}
-.top nav{display:flex;gap:22px}
-.top nav a{color:var(--muted);text-decoration:none;font-size:.94rem}
-.top nav a:hover{color:var(--ink)}
-button{font:inherit;color:inherit;cursor:pointer}
-.theme{background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px;font-size:.88rem}
-h1,h2,h3{line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(2.3rem,5vw,3.7rem);font-weight:700}
-h2{font-size:clamp(1.7rem,3vw,2.3rem)}
-h3{font-size:1.3rem}
-p{max-width:66ch}
-.muted{color:var(--muted)}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-block:72px 84px}
-.hero .lead{font-size:1.16rem;margin-top:22px;color:var(--muted)}
-.facts{margin-top:24px;display:grid;grid-template-columns:auto 1fr;gap:6px 20px}
-.facts dt{color:var(--muted)}
-.facts dd{font-weight:500}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:1px solid var(--accent)}
-.btn.main{background:var(--accent);color:var(--on-accent)}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
-.panel svg{display:block;width:100%;height:auto;margin-block:14px}
-.node rect{fill:var(--bg);stroke:var(--line);stroke-width:1.5;transition:.2s}
-.node text{fill:var(--ink);font:500 13px var(--mono);text-anchor:middle}
-.node .sub{fill:var(--muted);font:400 11px var(--sans)}
-.edge{fill:none;stroke:var(--line);stroke-width:2;transition:.2s}
-.on rect{fill:var(--live-bg);stroke:var(--live)}
-.edge.on{stroke:var(--live);stroke-width:3}
-.asks{display:grid;gap:8px}
-.asks button{text-align:left;background:none;border:1px solid var(--line);border-radius:6px;padding:9px 13px;font-size:.95rem}
-.asks button[aria-pressed="true"]{border-color:var(--live);background:var(--live-bg)}
-.small{font-size:.9rem;color:var(--muted)}
-section{padding-block:76px;border-top:1px solid var(--line)}
-section>.wrap>h2+p{margin-top:12px;color:var(--muted)}
-.feature{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:44px}
-.feature h3{font-size:1.6rem}
-.feature p,.card p{margin-top:12px}
-.feature ul{margin-top:14px;padding-left:20px}
-.feature li{margin-top:7px}
-pre{background:var(--code);color:var(--code-ink);border-radius:10px;padding:20px;overflow-x:auto;font:400 .86rem/1.65 var(--mono)}
-.tools{font:400 .86rem/1.6 var(--mono);color:var(--muted)}
-.links{display:block;margin-top:14px;font-weight:500}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
-.cards.two{grid-template-columns:repeat(2,1fr)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column}
-.card .links{margin-top:auto;padding-top:16px}
-.field{margin-top:18px}
-.field label{display:flex;justify-content:space-between;gap:12px;font-weight:500}
-input[type=range],select{width:100%;margin-top:8px;accent-color:var(--accent)}
-select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px}
-.score{display:flex;align-items:baseline;gap:12px;margin-top:22px}
-.score output{font-size:3rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
-.bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:var(--line);margin-block:14px 10px}
-.bar i{display:block;transition:width .15s}
-#bn{background:var(--accent)}#bs{background:var(--live)}#bv{background:var(--muted)}
-.scroll{overflow-x:auto;margin-top:36px}
-table{width:100%;min-width:780px;border-collapse:collapse}
-th,td{text-align:left;vertical-align:top;padding:16px 18px 16px 0;border-bottom:1px solid var(--line)}
-th{font-size:.9rem;color:var(--muted);font-weight:500}
-td:nth-child(2){font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.skills{margin-top:32px;display:grid;grid-template-columns:200px 1fr}
-.skills dt,.skills dd{padding-block:14px;border-bottom:1px solid var(--line)}
-.skills dt{font-weight:600}
-.contact a.mail{display:inline-block;margin-top:20px;font-size:clamp(1.1rem,3vw,1.7rem);font-weight:600;overflow-wrap:anywhere}
-footer{border-top:1px solid var(--line);padding-block:26px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px}
-footer span{margin-right:auto}
-@media(max-width:900px){.hero,.feature{grid-template-columns:1fr;gap:36px}.hero{padding-block:48px 60px}.cards,.cards.two{grid-template-columns:1fr}section{padding-block:56px}}
-@media(max-width:560px){.skills{grid-template-columns:1fr}.skills dt{border:0;padding-bottom:0}.skills dd{padding-top:4px}.top nav{order:3;width:100%;justify-content:space-between}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+:root{--sea:#0a2540;--deep:#061a2f;--sky:#8fd3ff;--pink:#ff5c8a;--pale:#c5d8e8;--rule:#2b4a69;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--sea);color:#fff;font:400 17px/1.6 "Hanken Grotesk",system-ui,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,dl,dd{margin:0;padding:0}
+h1,h2,h3{font-weight:300;line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(3rem,7.4vw,6.6rem)}
+h2{font-size:clamp(2.3rem,5vw,4.2rem)}
+h3{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.15;letter-spacing:-.02em}
+p{max-width:60ch}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.band{padding:clamp(64px,9vw,128px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.lead{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.5;margin-top:22px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,88px);align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:24px;border:1px solid currentColor;background:none;font-weight:600;text-decoration:none}
+.btn.hot{background:var(--pink);border-color:var(--pink);color:var(--sea)}
+.btn:hover{background:#fff;border-color:#fff;color:var(--sea)}
+.more{display:inline-block;margin-top:28px;font-weight:600}
+.with{margin-top:20px;color:var(--pale);font-size:1rem}
+.sky,.white,.pink{color:var(--sea)}
+.sky{background:var(--sky)}.white{background:#fff}.pink{background:var(--pink)}.deep{background:var(--deep)}
+.sky .with,.white .with{color:#234968}
+
+nav{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:6px 30px;padding:14px max(5vw,20px);background:var(--sea);border-bottom:1px solid var(--rule)}
+nav b{font-weight:600;margin-right:auto}
+nav a{text-decoration:none;padding:8px 0}
+nav a:hover{color:var(--sky)}
+
+#top{position:relative;min-height:min(860px,calc(100vh - 70px));display:grid;align-items:center;padding:40px max(5vw,20px);overflow:hidden}
+.intro{position:relative;z-index:2;width:min(560px,46vw)}
+.intro .lead{color:var(--pale)}
+.intro .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cloud{position:absolute;inset:0 0 0 42%}
+.cloud canvas{width:100%;height:100%;display:block}
+#tags a{position:absolute;left:0;top:0;white-space:nowrap;text-decoration:none;font-weight:500;padding:7px 14px;border-radius:18px;background:var(--sea);border:1px solid var(--rule)}
+#tags a.hot{background:var(--pink);border-color:var(--pink);color:var(--sea)}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-block:clamp(36px,4vw,56px)}
+.facts b{display:block;font-weight:300;font-size:clamp(2.4rem,5vw,4.2rem);line-height:1;letter-spacing:-.04em}
+.facts span{display:block;margin-top:10px;font-weight:500;line-height:1.35}
+
+#steps{display:grid;gap:0;margin-top:34px;border-top:1px solid var(--rule)}
+#steps button{display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr);gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);padding:16px 12px}
+#steps b{font-weight:600;font-size:1.1rem}
+#steps span{color:var(--pale)}
+#steps button[aria-pressed=true]{background:var(--sky);color:var(--sea)}
+#steps button[aria-pressed=true] span{color:var(--sea)}
+.desk{position:relative;display:grid;place-items:center;padding:30px 0 40px}
+.desk:before{content:"";position:absolute;width:min(400px,82%);height:440px;background:var(--sky);transform:rotate(5deg)}
+.desk:after{content:"";position:absolute;width:min(400px,82%);height:440px;background:var(--pink);transform:rotate(-4deg)}
+#sheet{position:relative;z-index:2;width:min(400px,82%);height:450px;background:#fff;color:var(--sea);padding:32px;overflow:hidden}
+#sheet h4{font-weight:600;font-size:1.4rem;line-height:1.2;padding-bottom:14px;border-bottom:2px solid var(--sea)}
+#sheet p{font-weight:600;font-size:.95rem;margin-top:13px}
+#sheet i{display:block;height:6px;margin-top:6px;background:#cfdfeb}
+
+svg{display:block;width:100%;height:auto}
+.edge{fill:none;stroke:#4f9fce;stroke-width:3}
+.edge.on{stroke:var(--sea);stroke-width:6}
+.node rect{fill:var(--sky);stroke:#4f9fce;stroke-width:2}
+.node text{fill:var(--sea);font-size:17px;font-weight:600;text-anchor:middle}
+.node.on rect{fill:var(--sea);stroke:var(--sea)}.node.on text{fill:#fff}
+#asks{display:grid;gap:10px;margin-top:30px}
+#asks button{text-align:left;min-height:50px;padding:10px 20px;border-radius:25px;border:1px solid var(--sea);background:none;font-weight:500}
+#asks button[aria-pressed=true]{background:var(--sea);color:#fff}
+.note{font-size:.95rem;margin-top:16px}
+
+#total{display:block;font-weight:300;font-size:clamp(6rem,14vw,11rem);line-height:.9;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.scale{position:relative;height:14px;margin:30px 0 44px;background:linear-gradient(90deg,var(--sky),var(--pink))}
+#mark{position:absolute;top:-9px;width:6px;height:32px;margin-left:-3px;background:var(--sea)}
+.scale span{position:absolute;left:46%;top:20px;padding-left:8px;border-left:2px solid var(--sea);font-size:.95rem;line-height:1.2}
+.field{margin-top:20px}
+.field label{display:flex;justify-content:space-between;font-weight:600}
+select{width:100%;min-height:48px;margin-top:8px;padding:0 14px;border:1px solid var(--sea);border-radius:0;background:#fff;color:var(--sea);color-scheme:light}
+input[type=range]{width:100%;height:36px;margin:0;accent-color:var(--pink);color-scheme:light}
+
+.models{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:clamp(40px,5vw,72px)}
+.models article{display:flex;flex-direction:column}
+.art{height:250px;display:grid;align-items:end;margin-bottom:26px}
+.art svg{height:250px}
+.models p{margin-top:12px;color:var(--pale)}
+.bars{display:grid;gap:18px}
+.bars div{background:var(--rule);height:64px;position:relative}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--sky)}
+.bars .best i{background:var(--pink)}
+.bars span{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:center;padding:0 16px;color:var(--sea);font-weight:600}
+.bars em{font-style:normal;font-size:1.5rem;color:#fff}
+
+.sizes{display:flex;flex-wrap:wrap;align-items:flex-end;gap:40px clamp(24px,3vw,44px);margin-top:clamp(40px,5vw,72px);--u:min(60vw,290px)}
+.sizes article{flex:1 1 auto;width:max(calc(var(--s)*var(--u)),200px);flex-grow:0}
+.disc{width:calc(var(--s)*var(--u));aspect-ratio:1;border-radius:50%;background:var(--sky)}
+.sizes article:nth-child(2) .disc{background:var(--pink)}
+.sizes article:nth-child(3) .disc{background:#fff}
+.sizes b{display:block;font-weight:300;font-size:2.6rem;line-height:1;letter-spacing:-.03em;margin-top:20px}
+.sizes a{display:block;font-weight:600;margin-top:8px}
+.sizes p{color:var(--pale);font-size:1rem;margin-top:6px;min-height:7.6em}
+
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px;margin-top:clamp(36px,4vw,60px)}
+.skills h3{padding-bottom:14px;border-bottom:2px solid var(--sea)}
+.skills ul{list-style:none;margin-top:14px}
+.skills li{padding:5px 0;font-size:1.08rem;font-weight:500}
+
+#mail{display:inline-block;font-weight:500;font-size:clamp(1.15rem,3.4vw,2.6rem);letter-spacing:-.02em;margin-top:34px;overflow-wrap:anywhere}
+.out{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+@media(min-width:1180px){.sizes{--u:min(33vw,430px);flex-wrap:nowrap}}
+@media(max-width:900px){
+nav{flex-wrap:wrap}nav a{font-size:1rem}
+#top{display:block;min-height:0;padding-bottom:0}
+.intro{width:auto}
+.cloud{position:relative;inset:auto;height:430px;margin:24px -5vw 0}
+.two,.models{grid-template-columns:minmax(0,1fr)}
+.facts,.skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sizes p{min-height:0}
+}
+@media(max-width:520px){nav b{width:100%}nav{justify-content:space-between;gap:0 12px}#steps button{grid-template-columns:minmax(0,1fr);gap:2px}.skills{grid-template-columns:minmax(0,1fr)}#tags a{font-size:.9rem;padding:5px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap">
-<a class="name" href="#top">Rajvardhan Shewale</a>
-<nav aria-label="Main"><a href="#ai">AI</a><a href="#ds">Data science</a><a href="#analysis">Analysis</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<button class="theme" id="theme" type="button">Dark mode</button>
-</div></header>
+<nav aria-label="Main"><b>Rajvardhan Shewale</b><a href="#agents">AI</a><a href="#signals">Data science</a><a href="#data">Data</a><a href="#contact">Contact</a></nav>
 
-<main id="top">
-<div class="wrap hero">
-<div>
-<h1>I build AI systems, and the data work behind them.</h1>
-<p class="lead">Agents that research and critique their own writing, chatbots that answer from real documents, and models trained on data I cleaned myself.</p>
-<dl class="facts">
-<dt>Looking for</dt><dd>Data Scientist, AI Engineer and Data Analyst roles</dd>
-<dt>Studying</dt><dd>Final-year CSE (AI &amp; ML), Rajarambapu Institute of Technology</dd>
-<dt>CGPA</dt><dd>9.20</dd>
-</dl>
-<div class="cta"><a class="btn main" href="#ai">See my work</a><a class="btn" href="https://github.com/Precipitation-Rain">GitHub</a></div>
+<header id="top">
+<div class="intro">
+<h1>Rajvardhan Shewale</h1>
+<p class="lead">I build AI agents, train machine learning models, and find answers in millions of rows of data. Looking for Data Scientist, AI Engineer and Data Analyst roles.</p>
+<div class="acts"><a class="btn hot" href="#agents">See my projects</a><a class="btn" href="https://github.com/Precipitation-Rain">GitHub</a></div>
 </div>
-<div class="panel">
-<h3>How my college assistant answers</h3>
-<svg viewBox="0 0 440 344" role="img" aria-label="Graph: a classifier routes each question to academic search, fee search or a general answer, then a response node replies.">
-<path class="edge" data-r="academic" d="M220 66C220 112 75 104 75 146"/><path class="edge" data-r="fee" d="M220 66V146"/><path class="edge" data-r="general" d="M220 66C220 112 365 104 365 146"/>
-<path class="edge" data-r="academic" d="M75 198C75 244 220 234 220 280"/><path class="edge" data-r="fee" d="M220 198V280"/><path class="edge" data-r="general" d="M365 198C365 244 220 234 220 280"/>
-<g class="node" data-r="all"><rect x="145" y="14" width="150" height="52" rx="7"/><text x="220" y="36">classifier</text><text class="sub" x="220" y="54">LLM picks a route</text></g>
-<g class="node" data-r="academic"><rect x="8" y="146" width="134" height="52" rx="7"/><text x="75" y="168">academic_rag</text><text class="sub" x="75" y="186">searches handbook</text></g>
-<g class="node" data-r="fee"><rect x="153" y="146" width="134" height="52" rx="7"/><text x="220" y="168">fee_rag</text><text class="sub" x="220" y="186">searches fee PDF</text></g>
-<g class="node" data-r="general"><rect x="298" y="146" width="134" height="52" rx="7"/><text x="365" y="168">general</text><text class="sub" x="365" y="186">no search needed</text></g>
-<g class="node" data-r="all"><rect x="145" y="280" width="150" height="52" rx="7"/><text x="220" y="302">response</text><text class="sub" x="220" y="320">writes the answer</text></g>
+<div class="cloud"><canvas id="space" role="img" aria-label="A rotating cloud of points with five clusters, one for each area of work"></canvas><div id="tags"></div></div>
+</header>
+
+<div class="sky"><div class="in facts" style="padding-inline:max(5vw,20px)">
+<div><b>21.7M</b><span>rows in my largest cleaned dataset</span></div>
+<div><b>388K</b><span>drug and reaction pairs scored</span></div>
+<div><b>0.88</b><span>R² on test data for my best regression model</span></div>
+<div><b>9.20</b><span>CGPA, final-year CSE (AI &amp; ML), Rajarambapu Institute of Technology</span></div>
+</div></div>
+
+<section class="band deep" id="agents"><div class="in two">
+<div>
+<h2>An AI research team that checks its own work</h2>
+<p class="lead">Give Research Desk a topic. Two agents gather the evidence, then two more steps write the report and review it.</p>
+<div id="steps">
+<button type="button"><b>Search</b><span>Finds sources on the web</span></button>
+<button type="button"><b>Read</b><span>Opens the best page and extracts the text</span></button>
+<button type="button"><b>Write</b><span>Drafts a structured report</span></button>
+<button type="button"><b>Review</b><span>Scores it and lists what to improve</span></button>
+</div>
+<p class="with">Built with LangChain, Groq, Tavily and Streamlit</p>
+<div class="out"><button class="btn hot" id="run" type="button">Run the steps</button><a class="btn" href="https://github.com/Precipitation-Rain/Multi-Agent-Research-System">Research Desk code</a></div>
+</div>
+<div class="desk"><div id="sheet" aria-live="polite"></div></div>
+</div></section>
+
+<section class="band sky" id="rag"><div class="in two">
+<svg viewBox="0 0 560 470" role="img" aria-label="A classifier sends each question to the handbook, the fee document or a general answer, and a final step writes the reply">
+<path class="edge" data-r="academic" d="M280 80C280 145 95 130 95 190"/><path class="edge" data-r="fee" d="M280 80V190"/><path class="edge" data-r="general" d="M280 80C280 145 465 130 465 190"/>
+<path class="edge" data-r="academic" d="M95 270C95 335 280 320 280 385"/><path class="edge" data-r="fee" d="M280 270V385"/><path class="edge" data-r="general" d="M465 270C465 335 280 320 280 385"/>
+<g class="node" data-r="all"><rect x="180" y="10" width="200" height="72" rx="36"/><text x="280" y="52">Classify question</text></g>
+<g class="node" data-r="academic"><rect x="8" y="190" width="174" height="80" rx="40"/><text x="95" y="236">Search handbook</text></g>
+<g class="node" data-r="fee"><rect x="193" y="190" width="174" height="80" rx="40"/><text x="280" y="236">Search fee PDF</text></g>
+<g class="node" data-r="general"><rect x="378" y="190" width="174" height="80" rx="40"/><text x="465" y="236">No search</text></g>
+<g class="node" data-r="all"><rect x="180" y="385" width="200" height="72" rx="36"/><text x="280" y="427">Write answer</text></g>
 </svg>
-<div class="asks" id="asks">
+<div>
+<h2>A chatbot that knows where to look</h2>
+<p class="lead">My College Assistant works out what a student is asking, searches the right document, and answers for their programme.</p>
+<div id="asks">
 <button type="button" data-go="academic">What attendance do I need to sit for exams?</button>
 <button type="button" data-go="fee">What are the tuition fees for my programme?</button>
 <button type="button" data-go="general">Hi, how are you?</button>
 </div>
-<p class="small" style="margin-top:12px">Pick a question to see its route. This shows the graph from my code; it does not call a live model.</p>
-</div>
-</div>
-
-<section id="ai"><div class="wrap">
-<h2>AI engineering</h2>
-<p>Agents, retrieval and LLM workflows built with LangChain and LangGraph.</p>
-<div class="feature">
-<div>
-<h3>Research Desk</h3>
-<p>Give it a topic and it returns a written, reviewed report. The job is split so that each step does one thing well.</p>
-<ul>
-<li>A search agent finds sources with Tavily</li>
-<li>A reading agent opens the best page and extracts its text</li>
-<li>A writer chain drafts the report with its sources</li>
-<li>A critic chain scores the draft and lists what to improve</li>
-</ul>
-<p>When a request goes over the model’s token limit, the app shortens its input and tries again.</p>
-<p class="tools">Python, LangChain, Groq, Tavily, BeautifulSoup, Streamlit</p>
-<a class="links" href="https://github.com/Precipitation-Rain/Multi-Agent-Research-System">Research Desk on GitHub</a>
-</div>
-<pre><code># agents.py
-def web_search_agent():
-    return create_agent(
-        model=llm,
-        tools=[web_search]
-    )
-
-def scrape_url_agent():
-    return create_agent(
-        model=llm,
-        tools=[scrape_url]
-    )
-
-writer_chain = (
-    writer_prompt | llm | StrOutputParser()
-)
-critics_chain = (
-    critics_prompt | llm | StrOutputParser()
-)</code></pre>
-</div>
-<div class="cards">
-<article class="card"><h3>College Assistant</h3><p>A RAG chatbot that sends each question to the right college document, then tailors the answer to the student’s programme.</p><p class="tools">LangGraph, FAISS, MiniLM embeddings, Groq</p><a class="links" href="https://github.com/Precipitation-Rain/Agentic-AI">College Assistant code</a></article>
-<article class="card"><h3>LangGraph workflows</h3><p>Four working patterns: sequential, parallel, conditional and iterative. The iterative one rewrites a post using a reviewer’s feedback.</p><p class="tools">LangGraph, Tavily, Hugging Face, Groq</p><a class="links" href="https://github.com/Precipitation-Rain/Agentic-AI">Workflow code</a></article>
-<article class="card"><h3>GenAI building blocks</h3><p>Tool-calling agents, human-in-the-loop approval, structured output, and RAG with several retrieval methods.</p><p class="tools">LangChain, Chroma, Pydantic, Mistral</p><a class="links" href="https://github.com/Precipitation-Rain/Generative-AI">GenAI code</a></article>
+<p class="note">Pick a question to see its route. This shows how my code works and does not call a live model.</p>
+<p class="with">Built with LangGraph, FAISS and MiniLM embeddings</p>
+<a class="more" href="https://github.com/Precipitation-Rain/Agentic-AI">College Assistant code</a>
 </div>
 </div></section>
 
-<section id="ds"><div class="wrap">
-<h2>Data science and machine learning</h2>
-<p>Scoring systems and trained models, from raw data to an app or API.</p>
-<div class="feature">
+<section class="band white" id="signals"><div class="in two">
 <div>
-<h3>Adverse Event Ranking System</h3>
-<p>Which drug side effects deserve a closer look? I merged four FDA files, about 3.8 million rows, into 1.33 million unique reports, then ranked 388,373 drug and reaction pairs.</p>
-<ul>
-<li>Novelty: is the reaction missing from the official FDA label?</li>
-<li>Severity: how serious were the outcomes?</li>
-<li>Volume: how many reports support it, on a log scale?</li>
-</ul>
-<p>Reviewers can confirm, dismiss or escalate each signal in a dashboard, and every decision is saved.</p>
-<p class="tools">Pandas, MySQL, openFDA API, Streamlit, Plotly</p>
-<a class="links" href="https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System">Ranking system on GitHub</a>
-</div>
-<div class="panel">
-<h3>Try the scoring formula</h3>
+<h2>Which drug side effects need a closer look?</h2>
+<p class="lead">I merged four FDA files, about 3.8 million rows, then scored every drug and reaction pair on how new, how severe and how common it is. Reviewers confirm, dismiss or escalate each one in a dashboard.</p>
 <div class="field"><label for="nov">Is the reaction on the drug label?</label><select id="nov"><option value="10">No, it is not listed</option><option value="5">No label found</option><option value="1">Yes, already known</option></select></div>
-<div class="field"><label for="sev">Average severity <span id="sevV"></span></label><input id="sev" type="range" min="2" max="10" step="0.5" value="7"></div>
-<div class="field"><label for="vol">Report volume score <span id="volV"></span></label><input id="vol" type="range" min="1" max="10" step="1" value="3"></div>
-<div class="score"><output id="out" for="nov sev vol"></output><span id="cmp"></span></div>
-<div class="bar" aria-hidden="true"><i id="bn"></i><i id="bs"></i><i id="bv"></i></div>
-<p class="small">0.40 × novelty + 0.35 × severity + 0.25 × volume. Across my data the median score is 4.60 and the highest is 8.75.</p>
+<div class="field"><label for="sev"><span>Severity</span><span id="sevV"></span></label><input id="sev" type="range" min="2" max="10" step="0.5" value="7"></div>
+<div class="field"><label for="vol"><span>Number of reports, scored 1 to 10</span><span id="volV"></span></label><input id="vol" type="range" min="1" max="10" step="1" value="3"></div>
+<p class="with">Built with Pandas, MySQL, the openFDA API and Streamlit</p>
+<a class="more" href="https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System">Adverse Event Ranking System code</a>
 </div>
+<div>
+<output id="total" for="nov sev vol"></output>
+<div class="scale"><i id="mark"></i><span>Median pair, 4.60</span></div>
+<h3 id="verdict"></h3>
+<p class="note">Score out of 10: 40% novelty, 35% severity, 25% report volume. The highest pair in my data scored 8.75.</p>
 </div>
-<div class="cards">
-<article class="card"><h3>Mental health score predictor</h3><p>Predicts a student’s score from daily habits. A random forest reached R² 0.88 on test data, against 0.74 for linear regression.</p><p class="tools">Scikit-learn, FastAPI, Pydantic</p><a class="links" href="https://github.com/Precipitation-Rain/Metal-Health-Predictor">Predictor code</a></article>
-<article class="card"><h3>AI-generated food image detector</h3><p>A pretrained ResNet18, fine-tuned to tell real food photos from AI-generated ones.</p><p class="tools">PyTorch, Torchvision, OpenCV</p><a class="links" href="https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection">Detector code</a></article>
-<article class="card"><h3>Maasuraksha</h3><p>Classifies maternal health risk as low, mid or high from six basic health readings. A learning project, not a medical tool.</p><p class="tools">XGBoost, Scikit-learn, Streamlit</p><a class="links" href="https://github.com/Precipitation-Rain/Maasuraksha1.0">Maasuraksha code</a></article>
+</div></section>
+
+<section class="band" id="ml"><div class="in">
+<h2>Models I have trained</h2>
+<div class="models">
+<article><div class="art"><div class="bars"><div><i style="width:74%"></i><span>Linear regression <em>0.74</em></span></div><div class="best"><i style="width:88%"></i><span>Random forest <em>0.88</em></span></div></div></div>
+<h3>Mental health score predictor</h3><p>Predicts a student’s score from sleep, screen time, stress and other habits, and serves it through an API. Bars show R² on test data.</p><p class="with">Scikit-learn, FastAPI</p><a class="more" href="https://github.com/Precipitation-Rain/Metal-Health-Predictor">Predictor code</a></article>
+<article><div class="art"><svg viewBox="0 0 300 250" aria-hidden="true"><defs><clipPath id="half"><path d="M0 0H150V250H0z"/></clipPath></defs>
+<ellipse cx="150" cy="226" rx="120" ry="14" fill="#061a2f"/><g clip-path="url(#half)"><circle cx="150" cy="122" r="108" fill="#fff"/><circle cx="150" cy="122" r="82" fill="#dcebf5"/><path d="M84 138C84 86 112 62 150 62V180C112 180 84 168 84 138z" fill="#ff5c8a"/><path d="M92 118C112 96 130 108 150 92V112C130 124 112 116 92 134z" fill="#fff"/><circle cx="118" cy="150" r="11" fill="#8fd3ff"/></g>
+<g fill="#8fd3ff"><path d="M156 18h24v24h-24zM184 24h24v24h-24zM212 42h24v24h-24zM236 70h22v24h-22zM240 98h22v24h-22zM240 126h22v24h-22zM232 154h22v24h-22zM210 182h24v22h-24zM182 198h24v22h-24zM156 204h22v22h-22z"/></g><g fill="#ff5c8a"><path d="M156 66h24v24h-24zM184 78h24v24h-24zM156 122h24v24h-24zM184 134h24v24h-24zM156 150h24v24h-24z"/></g><g fill="#fff"><path d="M156 94h24v24h-24zM184 106h24v24h-24z"/></g></svg></div>
+<h3>AI food photo detector</h3><p>Tells real food photos from AI-generated ones, using a pretrained ResNet18 that I fine-tuned.</p><p class="with">PyTorch, OpenCV</p><a class="more" href="https://github.com/Precipitation-Rain/AI-Generated-Food-Image-Detection">Detector code</a></article>
+<article><div class="art"><svg viewBox="0 0 300 250" aria-hidden="true"><path d="M150 232C40 160 18 112 18 78C18 38 48 16 82 16C112 16 138 34 150 62C162 34 188 16 218 16C252 16 282 38 282 78C282 112 260 160 150 232z" fill="#ff5c8a"/><path d="M0 122H88L108 78L138 172L164 96L180 122H300" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/></svg></div>
+<h3>Maasuraksha</h3><p>Sorts maternal health risk into low, mid or high from six basic readings. A learning project, not a medical tool.</p><p class="with">XGBoost, Streamlit</p><a class="more" href="https://github.com/Precipitation-Rain/Maasuraksha1.0">Maasuraksha code</a></article>
 </div>
 </div></section>
 
-<section id="analysis"><div class="wrap">
-<h2>Data analysis at scale</h2>
-<p>Good models start with clean data, so I have practised on large, messy datasets.</p>
-<div class="scroll" tabindex="0" role="region" aria-label="Data analysis projects"><table>
-<thead><tr><th>Project</th><th>Size</th><th>What I did and found</th><th>Tools</th></tr></thead>
-<tbody>
-<tr><td><a href="https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study">NYC 311 requests</a></td><td>21.7M rows</td><td>Cleaned 41 columns, fixing missing values, invalid entries and inconsistent text.</td><td class="tools">DuckDB, SQL, Parquet</td></tr>
-<tr><td><a href="https://github.com/Precipitation-Rain/US-Accidents-Case-Study">US road accidents</a></td><td>7.7M rows</td><td>Ten states account for 68% of accidents. California alone has 22.5%.</td><td class="tools">Pandas, Seaborn, Plotly</td></tr>
-<tr><td><a href="https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard">FinSight banking dashboard</a></td><td>50K rows</td><td>Built 8 Power BI pages. The top 28% of active customers drive 52% of spend.</td><td class="tools">Power BI, DAX, Pandas</td></tr>
-<tr><td><a href="https://github.com/Precipitation-Rain/Project-Case-Studies">NYC Airbnb listings</a></td><td>48.9K rows</td><td>Manhattan and Brooklyn hold 85% of listings.</td><td class="tools">Pandas, Power BI</td></tr>
-</tbody></table></div>
+<section class="band deep" id="data"><div class="in">
+<h2>Comfortable with data at any size</h2>
+<p class="lead">Each circle’s area matches the number of rows.</p>
+<div class="sizes">
+<article style="--s:1"><div class="disc"></div><b>21.7M</b><a href="https://github.com/Precipitation-Rain/New-York-Service-Request-Case-Study">NYC 311 requests</a><p>Cleaned 41 columns of missing, invalid and inconsistent values with DuckDB and SQL.</p></article>
+<article style="--s:.595"><div class="disc"></div><b>7.7M</b><a href="https://github.com/Precipitation-Rain/US-Accidents-Case-Study">US road accidents</a><p>Ten states account for 68% of accidents. Analysed in Pandas.</p></article>
+<article style="--s:.421"><div class="disc"></div><b>3.8M</b><a href="https://github.com/Precipitation-Rain/Adverse-Event-Ranking-System">FDA safety files</a><p>Four files merged into 1.33 million unique reports.</p></article>
+<article style="--s:.048"><div class="disc"></div><b>50K</b><a href="https://github.com/Precipitation-Rain/Finance-Analytics-Dashboard">Bank transactions</a><p>An 8-page Power BI dashboard. The top 28% of active customers drive 52% of spend.</p></article>
+</div>
 </div></section>
 
-<section id="skills"><div class="wrap">
-<h2>Skills</h2>
-<dl class="skills">
-<dt>Generative AI</dt><dd>LangChain, LangGraph, RAG, AI agents, tool calling, FAISS, Chroma, prompt design</dd>
-<dt>Machine learning</dt><dd>Scikit-learn, XGBoost, PyTorch, NLP, feature engineering, model evaluation</dd>
-<dt>Data</dt><dd>Python, SQL, Pandas, NumPy, DuckDB, MySQL, Excel</dd>
-<dt>Visualisation</dt><dd>Power BI, Tableau, Plotly, Seaborn, Matplotlib</dd>
-<dt>Building and shipping</dt><dd>FastAPI, Streamlit, Docker, Git, GitHub</dd>
-</dl>
+<section class="band white" id="skills"><div class="in">
+<h2>What I work with</h2>
+<div class="skills">
+<div><h3>Generative AI</h3><ul><li>LangChain</li><li>LangGraph</li><li>RAG</li><li>Tool-calling agents</li><li>FAISS and Chroma</li></ul></div>
+<div><h3>Machine learning</h3><ul><li>Scikit-learn</li><li>XGBoost</li><li>PyTorch</li><li>NLP</li><li>Feature engineering</li></ul></div>
+<div><h3>Data</h3><ul><li>Python and SQL</li><li>Pandas and NumPy</li><li>DuckDB and MySQL</li><li>Power BI and Tableau</li><li>Plotly and Seaborn</li></ul></div>
+<div><h3>Shipping</h3><ul><li>FastAPI</li><li>Streamlit</li><li>Docker</li><li>Git and GitHub</li><li>Excel</li></ul></div>
+</div>
 </div></section>
 
-<section id="contact" class="contact"><div class="wrap">
-<h2>Hiring for data or AI?</h2>
-<p>I am open to internships and entry-level roles. Email is the quickest way to reach me.</p>
-<a class="mail" href="mailto:rajvardhanshewale7220@gmail.com">rajvardhanshewale7220@gmail.com</a>
+<section class="band pink" id="contact"><div class="in">
+<h2>Let’s build something with data</h2>
+<p class="lead">I am open to internships and entry-level roles.</p>
+<a id="mail" href="mailto:rajvardhanshewale7220@gmail.com">rajvardhanshewale7220@gmail.com</a>
+<div class="out"><button class="btn" id="copy" type="button">Copy email address</button><a class="btn" href="https://www.linkedin.com/in/rajvardhanshewale/">LinkedIn</a><a class="btn" href="https://github.com/Precipitation-Rain">GitHub</a><a class="btn" href="https://www.kaggle.com/shambhushewale">Kaggle</a></div>
 </div></section>
-</main>
-
-<footer><div class="wrap"><span>Rajvardhan Shewale, 2026</span>
-<a href="https://github.com/Precipitation-Rain">GitHub</a><a href="https://www.linkedin.com/in/rajvardhanshewale/">LinkedIn</a><a href="https://www.kaggle.com/shambhushewale">Kaggle</a><a href="https://sites.google.com/view/rajvardhanshewale1771/home">Google Site</a>
-</div></footer>
 
 <script>
+{
 const $ = id => document.getElementById(id);
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// Theme: follow the system until the visitor chooses
-const root = document.documentElement;
-function setTheme(mode) {
-  root.dataset.theme = mode;
-  $("theme").textContent = mode === "dark" ? "Light mode" : "Dark mode";
+// Hero: a rotating vector space, one cluster per area of work
+const groups = [
+  ["AI agents", "#agents", -1, .42, .25], ["RAG", "#rag", .05, .8, -.55],
+  ["Machine learning", "#ml", 1, .3, .35], ["Large datasets", "#data", .5, -.72, .5],
+  ["Drug safety", "#signals", -.65, -.62, -.45]
+];
+let seed = 7;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const near = () => (rnd() + rnd() + rnd() - 1.5) * .62;
+const points = [];
+groups.forEach((c, i) => { for (let k = 0; k < 330; k++) points.push([c[2] + near(), c[3] + near(), c[4] + near(), i]); });
+for (let k = 0; k < 450; k++) points.push([(rnd() - .5) * 3.4, (rnd() - .5) * 2.8, (rnd() - .5) * 3, -1]);
+const links = groups.map((c, i) => points.slice(i * 330, i * 330 + 14));
+
+$("tags").innerHTML = groups.map(c => `<a href="${c[1]}">${c[0]}</a>`).join("");
+const tags = [...$("tags").children], canvas = $("space"), pen = canvas.getContext("2d");
+let hot = 0, held = false, w = 0, h = 0, turn = .4, nudge = 0, last = 0, swap = 0, seen = true, running = false;
+
+function draw() {
+  const a = turn + nudge, ca = Math.cos(a), sa = Math.sin(a), ct = Math.cos(.32), st = Math.sin(.32);
+  const size = Math.min(w, h * 1.15) * .3;
+  const at = p => {
+    const x = p[0] * ca + p[2] * sa, z = p[2] * ca - p[0] * sa;
+    const y = p[1] * ct - z * st, d = p[1] * st + z * ct, k = 3.4 / (3.4 + d) * size;
+    return [w / 2 + x * k, h / 2 - y * k, d];
+  };
+  pen.clearRect(0, 0, w, h);
+  for (const p of points) {
+    const [x, y, d] = at(p), on = p[3] === hot;
+    pen.globalAlpha = Math.max(.12, Math.min(1, (on ? .95 : .55) - d * .25));
+    pen.fillStyle = on ? "#ffffff" : "#8fd3ff";
+    const r = (on ? 3 : 2) - d * .6;
+    pen.fillRect(x, y, r, r);
+  }
+  const c = at(groups[hot].slice(2));
+  pen.globalAlpha = .9; pen.strokeStyle = pen.fillStyle = "#ff5c8a"; pen.lineWidth = 1.4;
+  for (const p of links[hot]) {
+    const q = at(p);
+    pen.beginPath(); pen.moveTo(c[0], c[1]); pen.lineTo(q[0], q[1]); pen.stroke();
+    pen.fillRect(q[0] - 2.5, q[1] - 2.5, 5, 5);
+  }
+  tags.forEach((t, i) => {
+    const q = at(groups[i].slice(2)), x = Math.max(80, Math.min(w - 80, q[0]));
+    t.style.transform = `translate(${x}px,${q[1] - 26}px) translate(-50%,-50%)`;
+    t.className = i === hot ? "hot" : "";
+  });
 }
-let saved = null;
-try { saved = localStorage.getItem("theme"); } catch (e) {}
-setTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
-$("theme").addEventListener("click", () => {
-  const next = root.dataset.theme === "dark" ? "light" : "dark";
-  setTheme(next);
-  try { localStorage.setItem("theme", next); } catch (e) {}
+function tick(now) {
+  if (!seen) { running = false; return; }
+  turn += Math.min(50, now - last) * .00016; last = now;
+  if (!held && now - swap > 3200) { hot = (hot + 1) % groups.length; swap = now; }
+  draw();
+  requestAnimationFrame(tick);
+}
+function start() { if (!calm && !running) { running = true; last = performance.now(); requestAnimationFrame(tick); } }
+const fit = new ResizeObserver(() => {
+  const ratio = Math.min(2, devicePixelRatio || 1);
+  w = canvas.clientWidth; h = canvas.clientHeight;
+  canvas.width = w * ratio; canvas.height = h * ratio;
+  pen.setTransform(ratio, 0, 0, ratio, 0, 0);
+  draw();
 });
+fit.observe(canvas);
+const watch = new IntersectionObserver(e => { seen = e[0].isIntersecting; if (seen) start(); });
+watch.observe(canvas);
+tags.forEach((t, i) => {
+  const pick = () => { hot = i; held = true; draw(); }, drop = () => { held = false; };
+  t.addEventListener("pointerenter", pick); t.addEventListener("focus", pick);
+  t.addEventListener("pointerleave", drop); t.addEventListener("blur", drop);
+});
+$("top").addEventListener("pointermove", e => { nudge = (e.clientX / innerWidth - .5) * .7; });
 
-// College assistant graph
-const askButtons = document.querySelectorAll("#asks button");
-function showRoute(route) {
-  document.querySelectorAll("[data-r]").forEach(el =>
-    el.classList.toggle("on", el.dataset.r === route || el.dataset.r === "all"));
-  askButtons.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.go === route)));
+// Research Desk: what each step hands to the next
+const steps = [
+  ["Search results", ["Title, link and snippet", "Title, link and snippet", "Title, link and snippet", "Title, link and snippet", "Title, link and snippet"]],
+  ["Page text", ["Menus and scripts removed", "Clean text from one source"]],
+  ["Research report", ["Introduction", "Key findings", "Conclusion", "Sources"]],
+  ["Critic review", ["Score out of 10", "Strengths", "Areas to improve", "One-line verdict"]]
+];
+const stepButtons = [...document.querySelectorAll("#steps button")];
+let timer = 0;
+function showStep(i) {
+  stepButtons.forEach((b, k) => b.setAttribute("aria-pressed", String(k === i)));
+  $("sheet").innerHTML = `<h4>${steps[i][0]}</h4>` + steps[i][1].map((t, k) =>
+    `<p>${t}</p><i style="width:${94 - k * 7 % 30}%"></i><i style="width:${62 + k * 11 % 30}%"></i>`).join("");
 }
-askButtons.forEach(b => b.addEventListener("click", () => showRoute(b.dataset.go)));
-showRoute("academic");
+stepButtons.forEach((b, i) => b.addEventListener("click", () => { clearInterval(timer); showStep(i); }));
+$("run").addEventListener("click", () => {
+  clearInterval(timer);
+  let i = 0; showStep(0);
+  timer = setInterval(() => { i++; showStep(i); if (i === 3) clearInterval(timer); }, 1300);
+});
+showStep(2);
 
-// Signal score, same weights as the project
+// College assistant: light up the chosen route
+const asks = [...document.querySelectorAll("#asks button")];
+function route(name) {
+  document.querySelectorAll("[data-r]").forEach(e => e.classList.toggle("on", e.dataset.r === name || e.dataset.r === "all"));
+  asks.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.go === name)));
+}
+asks.forEach(b => b.addEventListener("click", () => route(b.dataset.go)));
+route("academic");
+
+// Drug safety score, with the weights used in the project
 function score() {
-  const n = 0.40 * $("nov").value, s = 0.35 * $("sev").value, v = 0.25 * $("vol").value;
-  const total = n + s + v;
-  $("sevV").textContent = $("sev").value + " / 10";
-  $("volV").textContent = $("vol").value + " / 10";
-  $("out").textContent = total.toFixed(2);
-  $("cmp").textContent = total > 4.6 ? "above the median pair" : "at or below the median pair";
-  $("bn").style.width = n * 10 + "%";
-  $("bs").style.width = s * 10 + "%";
-  $("bv").style.width = v * 10 + "%";
+  const total = .4 * $("nov").value + .35 * $("sev").value + .25 * $("vol").value;
+  $("sevV").textContent = $("sev").value; $("volV").textContent = $("vol").value;
+  $("total").textContent = total.toFixed(2);
+  $("mark").style.left = total * 10 + "%";
+  $("verdict").textContent = total > 4.6 ? "Above the median pair in my data" : "At or below the median pair in my data";
 }
 ["nov", "sev", "vol"].forEach(id => $(id).addEventListener("input", score));
 score();
+
+$("copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText($("mail").textContent); $("copy").textContent = "Copied"; }
+  catch (e) { $("copy").textContent = "Select the address to copy it"; }
+});
+}
 </script>
 </body>
 </html>
